@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'axiatamedium';
+    src: url('fonts/axiata_medium_1-webfont.woff2') format('woff2'),
+    url('fonts/axiata_medium_1-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'axiatabookitalic';
+    src: url('fonts/axiata_bookitalic_1-webfont.woff2') format('woff2'),
+    url('fonts/axiata_bookitalic_1-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+
+}
+
+@font-face {
+    font-family: 'axiatabook';
+    src: url('fonts/axiata_book_1-webfont.woff2') format('woff2'),
+    url('fonts/axiata_book_1-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'axiatabold';
+    src: url('fonts/axiata_bold_1-webfont.woff2') format('woff2'),
+    url('fonts/axiata_bold_1-webfont.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+
+}

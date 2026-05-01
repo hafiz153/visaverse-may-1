@@ -1,0 +1,131 @@
+.pathway-section{
+    .container{
+        border: 1px solid rgba($black, 0.1);
+        padding: 80px 40px;
+        border-radius: 40px;
+        @include breakpoint(lg){
+            padding: 30px 16px;
+        }
+        .section-head {
+            margin-inline: auto;
+        }
+        .pathway-cards {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 170px;
+            justify-content: center;
+            align-items: center;
+            height: fit-content;
+            @include breakpoint(lg){
+                margin-top: 45px;
+            }
+            @include breakpoint("1522px"){
+                align-items: center;
+                justify-content: center;
+            }
+            .pathway-card {
+                padding: 30px;
+                border-radius: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                gap: 60px;
+                transition: all 0.3s ease-in-out;
+                flex: 1 1 auto;
+                min-width: 340px;
+                max-width: calc(100% / 5);
+                @include breakpoint("1876px"){
+                    max-width: calc(100% / 4);
+                }
+                @include breakpoint("1522px"){
+                    max-width: calc(100% / 3);
+                }
+                @include breakpoint("1169px"){
+                    max-width: calc(100% / 2);
+                }
+                @include breakpoint("615px"){
+                    max-width: calc(100%);
+                    min-width: unset;
+                    position: sticky;
+                    top: 0;
+                }
+                .card-head{
+                    display: flex;
+                    justify-content: space-between;
+                    .card-title{
+                        @extend .desktop-lead-text-3;
+                        color: $black;
+                        @include breakpoint(sm){
+                            // mobile-lead-text-3
+                        font-family: $font_general_sans;
+                        font-weight: 500; 
+                        font-size: 20px;
+                        line-height: 22px;
+                        letter-spacing: -0.8px;
+                        }
+                    }
+                    .card-icon{
+                        height: 30px;
+                        width: 30px;
+                        @include breakpoint(sm){
+                            height: 24px;
+                            width: 24px;
+                        }
+                        img{
+                            height: 30px;
+                            width: 30px;
+                            object-fit: contain;
+                            @include breakpoint(sm){
+                                height: 24px;
+                                width: 24px;
+                            }
+                        }
+                    }
+                }
+                .card-description{
+                    @extend.desktop-body-text-3;
+                    color: $black;
+                }
+                // ODD CARDS 
+                &:nth-child(odd) {
+                    transform: rotate(5deg);
+                }
+
+                // EVEN CARDS 
+                &:nth-child(even) {
+                    transform: rotate(-5deg);
+
+                }
+
+                // CARDS USING INDEX 
+                &:nth-child(1) {
+                    background-color: #C0FFF2;
+                }
+                
+                &:nth-child(2) {
+                    background-color: #DECBFF;
+                }
+                
+                &:nth-child(3) {
+                    background-color: #F6F1C2;
+                }
+                
+                &:nth-child(4) {
+                    background-color: #B8FFB1;
+                }
+                
+                &:nth-child(5) {
+                    background-color: #FFDECB;
+                }
+                
+                &:nth-child(6) {
+                    background-color: #C0FFF2;
+                }
+
+                &:hover{
+                    transform: rotate(0deg);
+                }
+            }
+        }
+    }
+}

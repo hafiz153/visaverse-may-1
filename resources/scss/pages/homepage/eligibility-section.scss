@@ -1,0 +1,91 @@
+.eligibility-section {
+    .container {
+        background-color: rgba($black, 0.05);
+        border-radius: 40px;
+        position: relative;
+        padding: 100px 40px 40px 40px;
+        overflow: hidden;
+
+        @include breakpoint(lg){
+            padding: 30px 16px;
+        }
+
+        .section-head {
+            position: relative;
+            z-index: 3;
+            &.bottom{
+                .description{
+                    color: $white;
+                }
+            }
+        }
+
+        .bg-image {
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .cards-container {
+            display: flex;
+          
+            margin-top: 140px;
+            z-index: 5;
+            position: relative;
+            justify-content: center;
+
+            @include breakpoint("1600px"){
+                flex-wrap: wrap;
+            }
+            @include breakpoint (md){
+                margin-top: 30px;
+                margin-top: 30px;
+            }
+            .card {
+                width: 100%;
+                height: auto;
+                overflow: hidden;
+                border-radius: 40px;
+                position: relative;
+                background-color: white;
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                gap: 80px;
+                max-width: 440px;
+                flex-grow: 1;
+                justify-content: space-between;
+                @include breakpoint(lg){
+                    max-width: 296px;
+                    height: auto;
+                    gap: 40px;
+                }
+
+                @include breakpoint (md){
+                    max-width: unset;
+                }
+                .title{
+                    color: $black;
+                    @extend .desktop-lead-text-3;
+
+                    @include breakpoint(md){
+                          // mobile-lead-text-3
+                    font-family: $font_general_sans;
+                    font-weight: 500; 
+                    font-size: 20px;
+                    line-height: 22px;
+                    letter-spacing: -0.8px;
+                    }
+                }
+                .description {
+                    color: $black;
+                    @extend .desktop-body-text-3;
+                }
+
+            }
+        }
+    }
+}

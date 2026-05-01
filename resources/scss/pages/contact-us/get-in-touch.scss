@@ -1,0 +1,135 @@
+.get-in-touch-container {
+    padding-top: 60px !important;
+    max-width: 1375px;
+    width: 100%;
+    margin: 0 auto !important;;
+
+    .key-points-container {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+
+        padding: 40px 0px;
+        flex-wrap: wrap;
+        // align-items: center;
+
+        @include breakpoint(lg) {
+            flex-wrap: wrap;
+            flex-direction: column;
+           
+        }
+
+        .key-points-card {
+            display: flex;
+            flex-basis: calc(33.33% - 20px);
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            background-color: #e5c099;
+            padding: 42px 30px;
+            border-radius: 40px;
+
+
+            @include breakpoint(lg) {
+                align-items: center;
+               max-width: 100%;
+            }
+
+            .icon {
+                // padding: 14.5px;
+                padding: 28px;
+                max-width: fit-content;
+                border-radius: 100%;
+                max-height: fit-content;
+
+                img {
+                    width: 30px;
+                    height: 30px;
+                    object-fit: contain;
+                }
+            }
+
+            .card-content {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+
+                .card-title {
+                    color: $black;
+                    @extend .desktop-lead-text-2;
+                    text-wrap: nowrap;
+                    // letter-spacing: -2% !important;
+
+                    @include breakpoint(md) {
+                        // mobile-lead-text-3
+                        font-family: $font_general_sans;
+                        font-weight: 500;
+                        font-size: 20px;
+                        line-height: 22px;
+                        letter-spacing: -0.8px;
+                    }
+                }
+
+                .contact-email {
+                    display: flex;
+                    gap: 20px;
+                    flex-wrap: wrap;
+                    justify-content: center;
+
+                }
+
+                .contact-number {
+                    display: flex;
+                    gap: 20px;
+                }
+
+                .point-text {
+                    @extend .desktop-lead-text-5;
+                    line-height: 100% !important;
+                    // letter-spacing: -2%;
+                    color: $black;
+                    text-align: center;
+
+                    @include breakpoint(lg) {
+                        // mobile-lead-text-5
+                        font-family: $font_general_sans;
+                        font-weight: 500;
+                        font-size: 16px;
+                        line-height: 20px;
+                        letter-spacing: 0.32px;
+                    }
+                }
+
+            }
+        }
+
+        // Apply nth-child to key-points-card color
+        .key-points-card:nth-child(1) {
+            background-color: #F6F1C2 !important;
+        }
+
+        .key-points-card:nth-child(2) {
+            background-color: #E3CDFF !important;
+        }
+
+        .key-points-card:nth-child(3) {
+            background-color: #B8FFB1 !important;
+        }
+
+
+        // Apply nth-child to key-points-card and target .icon inside it
+        .key-points-card:nth-child(1) .icon {
+            background-color: #FFFFFF !important;
+        }
+
+        .key-points-card:nth-child(2) .icon {
+            background-color: #FFFFFF !important;
+        }
+
+        .key-points-card:nth-child(3) .icon {
+            background-color: #FFFFFF !important;
+        }
+
+    }
+}

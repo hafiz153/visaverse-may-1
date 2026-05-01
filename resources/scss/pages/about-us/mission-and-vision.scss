@@ -1,0 +1,65 @@
+.mission-and-vision{
+    max-width: 1610px;
+    margin: 0 auto;
+    .container{
+        border: 1.5px solid rgba($black, 0.2);
+        border-radius: 40px;
+        padding: 100px;
+        @include breakpoint(lg){
+            border-radius: 30px;
+            padding: 20px;
+        }
+
+        .section-head {
+            max-width: 600px;
+        }
+
+        .mission-vision-container{
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            @include breakpoint(lg){
+                margin-top: 30px;
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .mission-vision-card{
+                display: flex;
+                flex-direction: column;
+                gap: 40px;
+                height: auto;
+                @include breakpoint(lg){
+                    text-align: center;
+                    gap: 20px;
+                }
+                .card-title{
+                    @extend .desktop-lead-text-2;
+                    color: $blue;
+
+                    @include breakpoint(lg){
+                          // mobile-lead-text-3
+       
+                    font-size: 20px;
+                    line-height: 22px;
+                    letter-spacing: -0.8px;
+                    }
+                }
+                .card-description{
+                   @extend .desktop-body-text-2;
+                   color: $black;
+
+                   @include breakpoint(lg){
+                      // mobile-lead-text-5
+            
+                    font-size: 16px;
+                    line-height: 20px;
+                    letter-spacing: 0.32px;
+                   }
+                }
+            }
+        }
+    };
+  
+}

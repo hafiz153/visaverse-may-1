@@ -1,0 +1,121 @@
+.who-we-are-banner {
+    .container {
+        position: relative;
+        border-radius: 40px;
+        overflow: hidden;
+        background-color: #FBFBFB;
+        @include breakpoint(sm) {
+            border-radius: 0px;
+        }
+
+        .banner-content {
+            max-width: 1610px;
+            position: relative;
+            z-index: 10;
+            margin: auto auto;
+            padding: 120px 0;
+
+            @include breakpoint(lg) {
+                padding: 30px 0;
+            }
+
+            .banner-content-inner {
+                max-width: 775px;
+                padding-right: clamp(15px, calc(0.019230769230769232 * (100vw - 360px) + 15px), 40px);
+                display: flex;
+                flex-direction: column;
+                margin-left: 40px;
+                gap: 30px;
+
+                @include breakpoint("1548px") {
+                    margin-left: 0px;
+                }
+
+                .title {
+                    @extend .desktop-h1;
+                    color: $black;
+
+                    span {
+                        color: $blue;
+                    }
+
+                    @include breakpoint(lg) {
+                        // mobile-h1
+                        font-family: $font_general_sans;
+                        font-weight: 600;
+                        font-size: 28px;
+                        line-height: 30px;
+                        letter-spacing: 0.56px;
+                    }
+                }
+
+                .description {
+                    @extend .desktop-body-text-1;
+                    color: $black;
+
+                    @include breakpoint(lg) {
+                        // mobile-body-text-1
+                        font-family: $font_inter;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 16px;
+                        letter-spacing: 0.32px;
+                    }
+                }
+
+                .banner-cta {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    @include breakpoint(sm) {
+                        flex-direction: column;
+
+                        a {
+                            width: 100%;
+                            justify-content: center;
+                            text-align: center;
+                        }
+                    }
+
+                    .play-btn {
+                        @extend .nav-link;
+                        background-color: $white;
+                        padding: 6px;
+                        padding-right: 20px;
+                        border-radius: 100px;
+                        display: flex;
+                        gap: 10px;
+                        align-items: center;
+                        border: 1.5px solid rgba($black, 0.2);
+                        @extend .desktop-button-text;
+                        color: $black;
+
+                        @include breakpoint(sm) {
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        .banner-image {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            z-index: 5;
+
+            @include breakpoint(sm) {
+                img {
+                    transform: translateX(150px);
+                }
+            }
+
+            img {
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+}

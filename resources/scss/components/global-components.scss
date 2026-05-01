@@ -1,0 +1,1282 @@
+/**********************************************************/
+/******************** NAV LINKS  *************************/
+/***********************************************************/
+.nav-link {
+    margin: 0;
+    padding: 12px 20px;
+    border-radius: 100px;
+    background-color: $white;
+    color: $black;
+    display: inline-block;
+    @extend .desktop-nav-link;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba($black, 0.2);
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba($black, 0.1);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+    }
+}
+
+
+/**********************************************************/
+/**************** PRIMARY / FILLED BUTTON *****************/
+/***********************************************************/
+.btn-primary {
+    margin: 0;
+    padding: 15px 20px;
+    border-radius: 100px;
+    background-color: $blue;
+    color: $white;
+    display: inline-block;
+    @extend .desktop-nav-link;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid $blue;
+    z-index: 5;
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: $blue-900;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease-in-out;
+        color: $white;
+        z-index: -1;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+    }
+
+    &[disabled] {
+        background-color: #E5E7EB;
+        border: none;
+        color: #6B7280;
+
+        &:hover::after {
+            transform: scaleX(0);
+        }
+    }
+}
+
+/**********************************************************/
+/********************** OUTLINE BUTTON ********************/
+/***********************************************************/
+.btn-outline {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 15px 20px;
+    border-radius: 100px;
+    background-color: $white !important;
+    color: $blue !important;
+    display: inline-block;
+    @extend .desktop-nav-link;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid $blue !important;
+    z-index: 5;
+    transition: all ease-in-out 0.3s;
+    height: fit-content;
+    text-align: center;
+
+    &.danger {
+        color: $danger !important;
+        border-color: $danger !important;
+        &:hover{
+            color: $white !important;
+            border-color: $white !important;
+            background-color: $danger !important;
+        }
+    }
+
+    &:hover {
+        color: $white !important;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: $blue;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease-in-out;
+        color: $white;
+        z-index: -1;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+        color: $white;
+    }
+}
+
+
+/**********************************************************/
+/********************** OUTLINE BUTTON ********************/
+/***********************************************************/
+.btn-read-more {
+    margin: 0;
+    padding: 15px 20px;
+    border-radius: 100px;
+    background-color: $white;
+    color: $black;
+    display: inline-block;
+    @extend .desktop-nav-link;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba($black, 0.1);
+    z-index: 5;
+    transition: all ease-in-out 0.3s;
+    -webkit-tap-highlight-color: #fff;
+
+
+    @include breakpoint(md) {
+        padding: 8px 12px;
+        // .mobile-common-link-text 
+        font-family: $font_general_sans;
+        font-weight: 500;
+        font-size: 10px;
+        line-height: 12px;
+    }
+
+    &:hover {
+        color: $white !important;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: $blue;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease-in-out;
+        color: $white;
+        z-index: -1;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+        color: $white !important;
+    }
+}
+
+/**********************************************************/
+/********************** Social Icon Link ********************/
+/***********************************************************/
+.social-icon-link {
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba($black, 0.2);
+    border-radius: 70px;
+    transition: all ease-in-out 0.3s;
+
+    svg {
+        height: 18px;
+        width: 18px;
+        object-fit: contain;
+
+        path {
+            fill: $black;
+            transition: all ease-in-out 0.3s;
+        }
+    }
+
+    &:hover {
+
+        // border-color: $blue;
+        svg {
+            path {
+                fill: $blue;
+            }
+        }
+    }
+}
+
+/**********************************************************/
+/*********************  FOOTER LINK ***********************/
+/***********************************************************/
+.footer-link {
+    @extend .desktop-footer-link;
+    color: $black;
+    transition: all ease-in-out 0.3s;
+    display: inline-block;
+    position: relative;
+
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background-color: $blue;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease-in-out;
+        z-index: -1;
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+    }
+
+    &:hover {
+        color: $blue;
+    }
+}
+
+/**********************************************************/
+/********************* LATEST NEWS CARD ********************/
+/***********************************************************/
+.card-label {
+    padding: 12px 20px;
+    border-radius: 100px;
+    color: $blue;
+    @extend .desktop-small-text;
+    background-color: white;
+
+    @include breakpoint(md) {
+        // .mobile-common-link-text 
+        font-family: $font_general_sans;
+        font-weight: 500;
+        font-size: 10px;
+        line-height: 12px;
+        padding: 6px 8px;
+
+    }
+}
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border: 1.5px solid rgba($black, 0.2);
+    border-radius: 40px;
+
+    &:hover {
+        border: 1.5px solid $blue;
+
+    }
+
+    @include breakpoint(desktop) {
+        padding: 16px;
+        border-radius: 30px;
+
+    }
+
+    .card-image {
+        position: relative;
+        // width: 375px;
+        height: 290px;
+        border-radius: 30px;
+        overflow: hidden;
+        user-select: none;
+
+        @include breakpoint(md) {
+            border-radius: 20px;
+        }
+
+        img {
+            position: absolute;
+            inset: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .tag {
+            position: absolute;
+            @extend .card-label;
+            right: 20px;
+            top: 20px;
+
+            @include breakpoint(md) {
+                right: 10px;
+                top: 10px;
+            }
+        }
+    }
+
+    .card-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        flex-grow: 1;
+
+        .card-body {
+            .card-title {
+                @extend .desktop-lead-text-3;
+                color: $black;
+                margin-top: 20px;
+
+                @include breakpoint (md) {
+                    // mobile-lead-text-3
+                    font-family: $font_general_sans;
+                    font-weight: 500;
+                    font-size: 20px;
+                    line-height: 22px;
+                    letter-spacing: -0.8px;
+
+                }
+            }
+
+            .card-description {
+                @extend .desktop-body-text-2;
+                color: $black;
+                margin-top: 20px;
+
+                @include breakpoint (md) {
+                    // .mobile-body-text-1 
+                    font-family: $font_inter;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 16px;
+                }
+            }
+        }
+
+        .card-footer {
+
+            .read-more {
+                @extend .btn-read-more;
+                margin-top: 40px;
+                display: inline-block;
+
+                @include breakpoint(md) {
+                    margin-top: 20px;
+                }
+            }
+        }
+    }
+}
+
+
+/**********************************************************/
+/********************* SECTION HEAD ********************/
+/***********************************************************/
+.section-head {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    max-width: 1640px;
+    justify-content: space-between;
+    width: 100%;
+    margin-inline: auto;
+    user-select: none;
+
+    @include breakpoint (md) {
+        gap: 30px;
+    }
+
+    @include breakpoint(lg) {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .left {
+        max-width: 655px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .title {
+            @extend .desktop-h1;
+            color: $black;
+
+            span {
+                color: $blue;
+            }
+
+            @include breakpoint (md) {
+                // @extend mobile-h1;
+                font-weight: 600;
+                font-size: 28px;
+                line-height: 30px;
+                text-align: center;
+            }
+        }
+
+        .subtitle {
+            @extend .mobile-display-1;
+            color: $black;
+
+            span {
+                color: $blue;
+            }
+
+            @include breakpoint (md) {
+                // @extend mobile-h1;
+                font-weight: 600;
+                font-size: 16px;
+                line-height: 30px;
+                text-align: center;
+            }
+        }
+    }
+
+    .right {
+        max-width: 655px;
+        width: 100%;
+
+        .description {
+            @extend.desktop-body-text-1;
+            color: $black;
+
+            @include breakpoint (md) {
+                // .mobile-body-text-1
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 16px;
+                text-align: center;
+            }
+        }
+
+        .btn-primary {
+            margin-top: 30px;
+            display: flex;
+            width: fit-content;
+            justify-content: center;
+
+            &.md-none {
+                @include breakpoint(lg) {
+                    display: none;
+                }
+            }
+
+            @include breakpoint (lg) {
+                // display: none;
+            }
+
+            @include breakpoint(xs) {
+                width: 100%;
+
+            }
+        }
+    }
+
+    // IF CENTERED
+    &.center {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+
+        .left,
+        .right {
+            max-width: 910px;
+
+            .title {
+                text-align: center;
+            }
+
+            .description {
+                text-align: center;
+            }
+
+        }
+
+        .right {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+
+            .cta-container {
+                display: flex;
+                justify-content: center;
+            }
+        }
+    }
+
+    // IF BOTTOM
+    &.bottom {
+
+        .left {
+            display: none;
+        }
+
+        .right {
+            display: none;
+
+            @include breakpoint(lg) {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                margin-top: 45px;
+            }
+
+            .btn-primary {
+                margin-top: 30px;
+                display: flex;
+                justify-content: center;
+
+                @include breakpoint(md) {
+                    margin-top: 20px;
+                }
+            }
+        }
+    }
+
+    // IF TOP
+    &.top {
+        .right {
+            display: block;
+
+            @include breakpoint(lg) {
+                display: none;
+            }
+        }
+    }
+
+    .btn-group {
+        justify-content: center !important;
+    }
+}
+
+/**********************************************************/
+/********************* LEADERSHIP CARD ********************/
+/***********************************************************/
+.leadership-card {
+    padding: 25px;
+    border-radius: 40px;
+    border: 1px solid rgba($black, 0.2);
+
+    @include breakpoint(md) {
+        border-radius: 30px;
+        padding: 20px;
+    }
+
+    .card-head {
+        display: flex;
+        gap: 15px;
+
+        @include breakpoint(2xl) {
+            flex-direction: column;
+        }
+
+        .left {
+            height: 120px;
+            width: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 100px;
+            overflow: hidden;
+            flex-shrink: 0;
+
+            img {
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                object-position: top;
+            }
+        }
+
+        .right {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .user-name {
+                @extend .desktop-lead-text-2;
+                color: $black;
+
+                @include breakpoint(lg) {
+                    // mobile-lead-text-3
+                    font-family: $font_general_sans;
+                    font-weight: 500;
+                    font-size: 20px;
+                    line-height: 22px;
+                    letter-spacing: -0.8px;
+                }
+            }
+
+            .user-title {
+                @extend .desktop-lead-text-5;
+                color: $blue;
+
+                @include breakpoint(md) {
+                    // mobile-lead-text-5
+                    font-family: $font_general_sans;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 20px;
+                    letter-spacing: 0.32px;
+                }
+            }
+        }
+    }
+
+    .card-body {
+        margin-top: 40px;
+        @extend .desktop-body-text-2;
+
+        .user-description {
+            display: inline;
+            overflow: hidden;
+            white-space: normal;
+            max-width: 100%;
+        }
+
+        .read-more-btn {
+            all: unset;
+            color: $blue;
+            display: inline;
+            cursor: pointer;
+
+        }
+    }
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    justify-content: start;
+
+    @include breakpoint(sm) {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/**********************************************************/
+/********************* Content Modal ********************/
+/***********************************************************/
+.visa-modal {
+    .card-head {
+        display: flex;
+        gap: 15px;
+
+        @include breakpoint(sm) {
+            flex-direction: column;
+        }
+
+        .left {
+            height: 120px;
+            width: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 100px;
+            overflow: hidden;
+            flex-shrink: 0;
+
+            img {
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                object-position: top;
+            }
+        }
+
+        .right {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .user-name {
+                @extend .desktop-lead-text-2;
+                color: $black;
+
+                @include breakpoint(lg) {
+                    // mobile-lead-text-3
+                    font-family: $font_general_sans;
+                    font-weight: 500;
+                    font-size: 20px;
+                    line-height: 22px;
+                    letter-spacing: -0.8px;
+                }
+            }
+
+            .user-title {
+                @extend .desktop-lead-text-5;
+                color: $blue;
+
+                @include breakpoint(md) {
+                    // mobile-lead-text-5
+                    font-family: $font_general_sans;
+                    font-weight: 500;
+                    font-size: 16px;
+                    line-height: 20px;
+                    letter-spacing: 0.32px;
+                }
+            }
+        }
+    }
+
+    .card-body {
+        margin-top: 40px;
+        @extend .desktop-body-text-2;
+        max-height: 200px; // Adjust this value based on your design needs
+        overflow-y: auto;
+        padding-right: 10px; // Prevents content from being hidden under the scrollbar
+        scrollbar-width: thin;
+        scrollbar-color: #d1d5db #ffffff;
+
+        .user-description {
+            display: inline;
+            overflow: hidden;
+            white-space: normal;
+            max-width: 100%;
+        }
+
+        @include breakpoint(md) {
+            max-height: 350px;
+        }
+
+        /* ===== Scrollbar CSS ===== */
+
+        /* Chrome, Edge, and Safari */
+        &::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: #ffffff;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background-color: #d1d5db;
+            border-radius: 40px;
+            border: 3px none #ffffff;
+        }
+    }
+}
+
+/**********************************************************/
+/********************* Secondary Banner ********************/
+/***********************************************************/
+.secondary-banner {
+    .container {
+        position: relative;
+        border-radius: 40px;
+        overflow: hidden;
+
+        @include breakpoint(md) {
+            border-radius: 20px;
+        }
+
+        .banner-content {
+            max-width: 1610px;
+            position: relative;
+            z-index: 10;
+            margin: auto auto;
+            padding: 140px clamp(15px, 0.0192307692 * (100vw - 360px) + 15px, 40px);
+
+            @include breakpoint(lg) {
+                padding: 60px clamp(15px, 0.0192307692 * (100vw - 360px) + 15px, 40px);
+            }
+
+            .banner-content-inner {
+                max-width: 775px;
+                display: flex;
+                flex-direction: column;
+                padding: 0;
+                gap: 30px;
+
+                .title {
+                    @extend .desktop-h1;
+                    color: $black;
+
+                    span {
+                        color: $blue;
+                    }
+
+                    @include breakpoint(lg) {
+                        // mobile-h1
+                        font-family: $font_general_sans;
+                        font-weight: 600;
+                        font-size: 38px;
+                        line-height: 42px;
+                        letter-spacing: 0.56px;
+                    }
+                }
+
+                .description {
+                    @extend .desktop-body-text-1;
+                    color: $black;
+
+                    @include breakpoint(lg) {
+                        // mobile-body-text-1
+                        font-family: $font_inter;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 16px;
+                        letter-spacing: 0.32px;
+                    }
+                }
+
+                .banner-cta {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    @include breakpoint(sm) {
+                        flex-direction: column;
+
+                        a {
+                            width: 100%;
+                            justify-content: center;
+                            text-align: center;
+                        }
+                    }
+
+                }
+            }
+        }
+
+        .banner-image {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            z-index: 5;
+            left: 0;
+
+            @include breakpoint(md) {
+                left: 0;
+            }
+
+            img {
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+}
+
+
+/**********************************************************/
+/********************* Input Form ********************/
+/***********************************************************/
+.form-head {
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    padding-bottom: 40px;
+    max-width: 600px;
+    margin-inline: auto;
+
+    .title {
+        color: $black;
+        @extend .desktop-h2;
+        text-align: center;
+    }
+
+    .form-id {
+        color: $black;
+        text-align: center;
+        @extend .desktop-body-text-3;
+    }
+
+    .description {
+        color: $black;
+        text-align: center;
+        @extend .desktop-body-text-2;
+
+        a {
+            color: $blue;
+            @extend .footer-link;
+            @extend .desktop-body-text-2;
+            font-size: 18px;
+            line-height: 18px;
+        }
+    }
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+
+    .input-field {
+        position: relative;
+        user-select: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .icon {
+            position: absolute;
+            height: 20px;
+            width: 20px;
+            top: 50%;
+            right: 20px;
+            transform: translateY(-50%);
+            cursor: pointer;
+            // pointer-events: none;
+        }
+
+        .otp-container {
+            display: flex;
+            gap: 12px;
+
+            input {
+                text-align: center;
+
+                &:focus {
+                    border: 1.5px solid $blue;
+                    color: $blue;
+                }
+            }
+        }
+    }
+}
+
+.form-control {
+    width: 100%;
+    padding: 15px;
+    border: 1.5px solid #E5E7EB;
+    border-radius: 20px;
+    outline: none;
+    transition: all 0.3s ease;
+    max-height: 60px;
+    @extend .desktop-lead-text-5;
+    font-weight: 500;
+    color: $black;
+
+    &::placeholder {
+        @extend .desktop-lead-text-5;
+        color: #9CA3AF;
+    }
+}
+
+.form-select {
+    width: 100%;
+    padding: 20px;
+    border: 1.5px solid #E5E7EB;
+    border-radius: 20px;
+    @extend .desktop-lead-text-5;
+    color: $black;
+    outline: none;
+    transition: 0.3s;
+    appearance: none;
+    background: url('data:image/svg+xml;utf8,<svg width="22" height="12" viewBox="0 0 22 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.375 1.25L11 10.625L1.625 1.25" stroke="%23242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat;
+    background-position: right 20px center;
+    background-size: 22px 12px;
+    background-size: 15px;
+    cursor: pointer;
+
+
+    .select-wrapper {
+        overflow-x: hidden;
+
+        select option:hover {
+            background-color: gray !important;
+        }
+
+    }
+}
+
+// FORM CHECKBOX 
+.form-checkbox {
+    display: flex;
+    cursor: pointer;
+    user-select: none;
+    align-items: center;
+
+    input[type="checkbox"] {
+        display: none;
+    }
+
+    .label-text {
+        color: $black-600;
+        @extend .desktop-body-text-3;
+
+        a {
+            color: $black;
+            text-decoration: underline;
+            transition: all 0.3s ease;
+
+            &:hover {
+                color: $blue;
+            }
+
+        }
+    }
+
+    .checkmark {
+        height: 24px;
+        width: 24px;
+        border: 1.5px solid #E5E7EB;
+        border-radius: 50%;
+        margin-right: 10px;
+        position: relative;
+        transition: all 0.3s ease;
+        flex-shrink: 0;
+    }
+
+    input:checked+.checkmark::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 16px;
+        height: 16px;
+        background-color: $blue;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+
+}
+
+.phone-input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 1.5px solid $black-200;
+    border-radius: 20px;
+    background-color: white;
+    padding: 20px;
+    transition: all 0.3s ease;
+    max-height: 60px;
+
+    .phone-input {
+        width: 100%;
+        height: 100%;
+        border: none;
+        outline: none;
+        width: 100%;
+        border-radius: 20px;
+        transition: all 0.3s ease;
+        @extend .desktop-lead-text-5;
+        font-weight: 500;
+        color: $black;
+        padding-block: 16px;
+
+        &::placeholder {
+            @extend .desktop-lead-text-5;
+            color: #9CA3AF;
+        }
+    }
+
+    .country-code {
+        @extend .desktop-lead-text-5;
+        font-weight: 500;
+        color: $black;
+        margin-right: 10px;
+    }
+
+    .flag-dropdown {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        position: relative;
+        margin-right: 5px;
+    }
+
+    .flag {
+        width: 20px;
+        height: 14px;
+        border-radius: 2px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .arrow {
+        margin-left: 5px;
+        font-size: 10px;
+    }
+
+
+
+    .country-dropdown-menu {
+        position: absolute;
+        top: 70px;
+        left: 10px;
+        width: 280px;
+        max-height: 200px;
+        overflow-y: auto;
+        border: 1px solid #ccc;
+        background: #fff;
+        border-radius: 8px;
+        display: none;
+        z-index: 1000;
+    }
+
+    .dropdown-item {
+        padding: 8px 10px;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        @extend .desktop-body-text-3;
+        font-weight: 400;
+        color: $black-200;
+    }
+
+    .dropdown-item:hover {
+        background-color: #f0f0f0;
+    }
+
+    .dropdown-item .flag {
+        margin-right: 10px;
+    }
+
+    .country-name {
+        flex: 1;
+    }
+}
+
+.submit-success {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+
+    .success-content {
+        max-width: 420px;
+        margin-inline: auto;
+
+        .title {
+            color: $black;
+            @extend .desktop-lead-text-3;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .description {
+            color: $black;
+            @extend .desktop-body-text-3;
+            text-align: center;
+        }
+    }
+}
+
+.accessibility-cta {
+    display: flex;
+    // gap: 20px;
+    // flex-direction: column;
+    justify-content: center;
+    margin-bottom: 40px;
+
+    .enable-audio {
+        border: 0;
+        outline: 0;
+        padding: 12px 20px;
+        // border: 1px solid #E5E7EB;
+        border-radius: 9999px;
+        background-color: transparent;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 16px;
+        color: $black;
+        line-height: 16px;
+        font-weight: 400;
+        color: $black;
+        font-family: $font_inter;
+        width: fit-content;
+    }
+
+    .language-selector {
+        position: relative;
+        display: inline-block;
+        width: fit-content;
+        background-color: transparent;
+        // border: 1px solid #E5E7EB;
+        border-radius: 9999px;
+
+        // background-color: #F9FAFB;
+        .language-button {
+            padding: 12px 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 16px;
+            color: $black;
+            line-height: 16px;
+            font-weight: 400;
+            color: $black;
+            font-family: $font_inter;
+            border: 0;
+            outline: 0;
+            background-color: transparent;
+        }
+
+        .language-button .arrow {
+            font-size: 10px;
+        }
+
+        .arrow svg {
+            width: 16px;
+            height: 16px;
+            vertical-align: middle;
+        }
+
+
+        .language-menu {
+            display: none;
+            position: absolute;
+            top: 110%;
+            left: 0;
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            list-style: none;
+            margin: 4px 0 0;
+            padding: 4px 0;
+            width: 100%;
+            z-index: 100;
+        }
+
+        .language-menu li {
+            padding: 6px 12px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .language-menu li:hover {
+            background-color: #f3f4f6;
+        }
+    }
+}
+
+.group {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

@@ -1,0 +1,70 @@
+.latest-news {
+    &.insights{
+        .news-cards{
+            .news-card{
+                padding: 20px;
+                border-radius: 30px;
+                border: 1.5px solid rgba($black, 0.2);
+                .card-image{
+                    border-radius: 20px;
+                }
+                .card-content{
+                    .card-body{
+                        .cart-title{
+                            @extend .desktop-lead-text-4;
+                        }
+                    }
+                    .card-footer{
+                        display: flex;
+                        .news-date{
+                            padding: 7px 12px;
+                            border-radius: 100px;
+                            background-color: rgba($black, 0.1);
+                            @extend .desktop-small-text;
+                            color: $black;
+                            margin-top: 25px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    &.inner-page{
+        max-width: 1530px;
+        margin-inline: auto;
+    }
+    .news-cards {
+        margin-block: 80px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+
+        @include breakpoint (lg) {
+            grid-template-columns: repeat(2, 1fr);
+            margin-block: 30px;
+        }
+
+        @include breakpoint (md) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .cta-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 50px;
+
+        .btn {
+            display: none;
+
+            @include breakpoint (lg) {
+                display: flex;
+            }
+        }
+    }
+
+}

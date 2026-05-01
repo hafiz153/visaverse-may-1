@@ -1,0 +1,83 @@
+
+// global
+@import "./global/config";
+@import "./global/font.scss";
+@import "./global/color.scss";
+@import "./global/breakpoint.scss";
+@import "./global/typography.scss";
+@import "./global/container.scss";
+@import "./global/global.scss";
+
+// Global Components 
+@import "./components/global-components.scss";
+@import "./components/cta-section.scss";
+@import "./components/video-popup.scss";
+@import "./global/chatbot.scss";
+// FORMS 
+@import "./global/forms.scss";
+@import "./global/form-builder.scss";
+// page component
+// Home page 
+@import "./pages/homepage/hero-section.scss";
+@import "./pages/homepage/processing-time.scss";
+@import "./pages/homepage/rcic-sticky-section.scss";
+@import "./pages/homepage/latest-news.scss";
+@import "./pages/homepage/why-canada.scss";
+@import "./pages/homepage/pathway-section.scss";
+@import "./pages/homepage/welcome-to-canada.scss";
+@import "./pages/homepage/eligibility-section.scss";
+@import "./pages/homepage/why-us-section.scss";
+@import "./pages/homepage/happy-client.scss";
+@import "./pages/homepage/who-we-are.scss";
+@import "./pages/homepage/step-by-step.scss";
+// About Us Page 
+@import "./pages/about-us/what-makes-us.scss";
+@import "./pages/about-us/mission-and-vision.scss";
+@import "./pages/about-us/what-we-offer.scss";
+@import "./pages/about-us/who-we-are-section.scss";
+@import "./pages/about-us/who-we-are-banner.scss";
+@import "./pages/about-us/leadership-banner.scss";
+@import "./pages/about-us/leadership-team-section.scss";
+
+// Immigration Page 
+@import "./pages/immigration/start-your-journey-section.scss";
+@import "./pages/immigration/settle-in-section.scss";
+@import "./pages/immigration/join-our-network-section.scss";
+
+// RCIC PAGE 
+@import "./pages/rcic-page/connect-section.scss";
+@import "./pages/rcic-page/why-choose-rcic.scss";
+@import "./pages/rcic-page/partner-with-rcic.scss";
+
+@import './pages/resource/resource.scss';
+
+// Membership Details Page
+@import './pages/membership-details/membership-details.scss';
+
+
+// Free consultation page
+@import "./pages/free-consultation/expert-immigration.scss";
+
+//Select Service Page
+@import "./pages/select-service-page/select-service.scss";
+
+// Contact-us
+@import "./pages/contact-us/contact-us";
+@import "./pages/contact-us/get-in-touch.scss";
+
+@import "./pages/rcic-members/rcic-members.scss";
+// layouts
+@import "./layouts/header.scss";
+@import "./layouts/footer.scss";
+
+
+// DASHBOARD
+@import "./global/dashboard.scss";
+
+// library
+@import "./library/library.scss";
+
+@import "./global/calender.scss"
+
+
+

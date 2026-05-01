@@ -1,0 +1,221 @@
+.happy-clients {
+    position: relative;
+    &.inner-page{
+        max-width: 1610px;
+        margin: 0 auto;
+    }
+    .review-cards-slider {
+        margin-block: 80px;
+
+        @include breakpoint(md) {
+            margin-block: 30px;
+        }
+
+        .review-card {
+            background-color: $white;
+            padding: 30px;
+            border-radius: 40px;
+            border: 1px solid rgba($black, 0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 80px;
+            justify-content: space-between;
+
+            @include breakpoint(md) {
+                gap: 50px;
+            }
+
+            .card-head {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+
+                @include breakpoint(md) {
+                    gap: 10px;
+                }
+
+                img {
+                    height: 70px;
+                    width: 70px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    overflow: hidden;
+
+                    @include breakpoint(md) {
+                        height: 50px;
+                        width: 50px;
+                    }
+                }
+
+                .client-name {
+                    @extend .desktop-lead-text-3;
+                    color: $black;
+
+                    @include breakpoint(md) {
+                        // mobile-lead-text-3
+                        font-family: $font_general_sans;
+                        font-weight: 500;
+                        font-size: 20px;
+                        line-height: 22px;
+                        letter-spacing: -0.8px;
+                    }
+                }
+
+                .client-location {
+                    @extend .desktop-lead-text-4;
+                    color: $black;
+
+                    @include breakpoint(md) {
+                        // mobile-lead-text-5
+                        font-family: $font_general_sans;
+                        font-weight: 500;
+                        font-size: 16px;
+                        line-height: 20px;
+                        letter-spacing: 0.32px;
+                    }
+                }
+            }
+
+            .card-footer {
+                flex-grow: 1;
+                display: flex;
+                justify-content: center;
+                align-items: end;
+
+                .client-review {
+                    color: $black;
+                    @extend .desktop-body-text-2;
+
+                    @include breakpoint (md) {
+                        // mobile-body-text-1
+                        font-family: $font_inter;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 16px;
+                        letter-spacing: 0.32px;
+                    }
+                }
+            }
+        }
+    }
+
+    .cta-container {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 30px;
+
+        @include breakpoint (lg) {
+            display: flex;
+        }
+    }
+
+}
+
+.pagination-naviagion-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+    .navigation-container {
+        border: 1px solid rgba($black, 0.1);
+        position: relative;
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        border-radius: 60px;
+
+        @include breakpoint(md) {
+            padding: 7px;
+        }
+
+        .review-swiper-next {
+            height: 40px;
+            width: 40px;
+            cursor: pointer;
+
+            @include breakpoint(md) {
+                height: 20px;
+                width: 20px;
+            }
+
+            svg {
+                height: 40px;
+                width: 40px;
+
+                @include breakpoint(md) {
+                    height: 20px;
+                    width: 20px;
+                }
+
+                path {
+
+                    stroke: $black;
+                    transition: all ease 0.3s;
+                }
+            }
+
+            &:hover {
+                svg path {
+                    stroke: $blue;
+                }
+            }
+        }
+
+        .review-swiper-pagination {
+            @extend .desktop-lead-text-5;
+            color: $black;
+            user-select: none;
+            min-width: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            @include breakpoint(md) {
+                // mobile-lead-text-5
+                font-family: $font_general_sans;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 20px;
+                letter-spacing: 0.32px;
+            }
+        }
+
+        .review-swiper-prev {
+            height: 40px;
+            width: 40px;
+            cursor: pointer;
+
+            @include breakpoint(md) {
+                height: 20px;
+                width: 20px;
+            }
+
+            svg {
+                height: 40px;
+                width: 40px;
+
+                @include breakpoint(md) {
+                    height: 20px;
+                    width: 20px;
+                }
+
+                path {
+
+                    stroke: $black;
+                    transition: all ease 0.3s;
+                }
+            }
+
+            &:hover {
+                svg path {
+                    stroke: $blue;
+                }
+            }
+
+        }
+    }
+}

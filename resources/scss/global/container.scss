@@ -1,0 +1,7 @@
+.container{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+.section{
+    padding: clamp(15px, calc(0.019230769230769232 * (100vw - 360px) + 15px), 40px);
+}

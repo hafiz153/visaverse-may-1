@@ -1,0 +1,113 @@
+.why-us-section {
+    .container {
+        background-color: rgba($black, 0.05);
+        border-radius: 40px;
+        position: relative;
+        padding: 100px 40px 40px 40px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        gap: 230px;
+        @include breakpoint(lg){
+            padding: 30px 16px;
+            gap: 0px;
+        }
+        .section-head {
+            position: relative;
+            z-index: 3;
+        }
+
+        .bg-image {
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .cards-container {
+            display: flex;
+            margin-top: 30px;
+            z-index: 5;
+            position: relative;
+            justify-content: center;
+
+            @include breakpoint(2xl){
+            flex-wrap: wrap;
+
+            }
+
+            @include breakpoint (md) {
+                margin-top: 30px;
+            }
+
+            .card {
+                width: 100%;
+                // height: 100%;
+                overflow: hidden;
+                border-radius: 40px;
+                position: relative;
+                background-color: white;
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                max-width: 354px;
+                height: auto;
+                justify-content: space-between;
+                @include breakpoint(md){
+                    max-width: unset;
+                }
+                @include breakpoint(xs) {
+                    max-width: 296px;
+                }
+
+                .icon {
+                    display: flex;
+                    align-items: center;
+                    justify-content: end;
+                    margin-bottom: 30px;
+
+                    img {
+                        height: 60px;
+                        width: 60px;
+                        object-fit: contain;
+                        @include breakpoint(md){
+                            height: 40px;
+                            width: 40px;
+                        }
+                    }
+                }
+
+                .title {
+                    color: $black;
+                    @extend .desktop-lead-text-1;
+                    margin-bottom: 20px;
+                    @include breakpoint(md){
+                    margin-bottom: 10px;
+                    // mobile-lead-text-1 
+                    font-family: $font_general_sans;
+                    font-weight: 500;
+                    font-size: 40px;
+                    line-height: 40px;
+                    letter-spacing: -0.8px;
+                    }
+                }
+
+                .sub-title {
+                    color: $black;
+                    @extend .desktop-lead-text-3;
+                    @include breakpoint(md){
+                    // mobile-lead-text-3
+                    font-family: $font_general_sans;
+                    font-weight: 500; 
+                    font-size: 20px;
+                    line-height: 22px;
+                    letter-spacing: -0.8px;
+                    }
+                }
+
+            }
+        }
+    }
+}

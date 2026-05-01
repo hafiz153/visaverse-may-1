@@ -1,0 +1,287 @@
+.home-hero {
+    padding-block: 0;
+    padding-bottom: 13px;
+    
+    max-height: 800px;
+
+    .container {
+        border-radius: 40px;
+        overflow: hidden;
+        height: calc(100dvh - 140px);
+        max-height: 800px;
+        max-width: 100%;
+        @include breakpoint(lg) {
+            border-radius: 30px;
+            max-height: 600px;
+
+        }
+
+        .slider-container {
+            position: relative;
+            border-radius: 40px;
+            height: calc(100dvh - 140px);
+            max-height: 800px;
+            @include breakpoint(lg) {
+                border-radius: 30px;
+                max-height: 600px;
+            }
+
+            .overly-content {
+                position: absolute;
+                bottom: 24px;
+                left: 20px;
+                right: 20px;
+                background-color: $white;
+                border-radius: 24px;
+                z-index: 55;
+                padding: 30px;
+                max-width: 1000px;
+
+                @include breakpoint(desktop) {
+                    bottom: 50px;
+
+                }
+
+                @include breakpoint(md) {
+                    padding: 16px;
+                    left: 10px;
+                    right: 10px;
+                    bottom: 35px;
+                }
+
+                .label {
+                    @extend .desktop-display-2;
+                    color: $blue;
+                    margin-bottom: 30px;
+
+                    @include breakpoint(md) {
+                        margin-bottom: 20px;
+
+                        // mobile-display-2
+                        font-family: $font_general_sans;
+                        font-style: italic;
+                        font-size: 23px;
+                        line-height: 24px;
+                    }
+                }
+
+                .title {
+                    @extend .desktop-display-1;
+                    font-size: 36px;
+                    font-weight: 500;
+                    color: $black;
+                    margin-bottom: 30px;
+
+                    @include breakpoint (lg) {
+                        // .mobile-display-1
+                        font-family: $font_general_sans;
+                        font-weight: 400;
+                        font-size: 24px;
+                        line-height: 30px;
+                        margin-bottom: 20px;
+                    }
+                }
+
+                .cta {
+                    display: flex;
+                    gap: 16px;
+                    align-items: center;
+
+                    @include breakpoint(md) {
+                        flex-direction: column;
+                        gap: 10px;
+                    }
+
+                    .left {
+                        position: relative;
+                        max-width: 100%;
+                        display: flex;
+
+                        @include breakpoint(md) {
+                            width: 100%;
+                        }
+
+                        .btn-outline {
+                            @include breakpoint(md) {
+                                width: 100%;
+                            }
+                        }
+                    }
+
+                    .right {
+                        display: flex;
+                        gap: 10px;
+                        align-items: center;
+                        transform: translateX(24px);
+
+                        .client-counter {
+                            @extend .desktop-lead-text-5;
+                            color: $black;
+                            text-wrap: nowrap;
+
+                            @include breakpoint(md) {
+                                font-size: 16px;
+                                line-height: 16px;
+                            }
+                        }
+
+                        .clients {
+                            display: flex;
+                            gap: 0;
+
+                            .client-avatar {
+                                height: 48px;
+                                width: 48px;
+                                border-radius: 100px;
+                                overflow: hidden;
+                                display: inline-block;
+                                margin: 0;
+                                padding: 0;
+
+                                @include breakpoint(md) {
+                                    height: 42px;
+                                    width: 42px;
+                                }
+
+                                img {
+                                    object-fit: cover;
+                                    margin: 0;
+                                    padding: 0;
+                                    height: 48px;
+                                    width: 48px;
+
+                                    @include breakpoint(md) {
+                                        height: 42px;
+                                        width: 42px;
+                                    }
+                                }
+                            }
+
+                            @for $i from 2 through 10 {
+                                .client-avatar:nth-child(#{$i}) {
+                                    transform: translateX(-15px * ($i - 1));
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .hero-slider {
+                border-radius: 40px;
+                height: calc(100dvh - 140px);
+                max-height: 800px;
+                @include breakpoint(lg) {
+                    border-radius: 30px;
+                    max-height: 600px;
+                }
+
+                .hero-slide {
+                    height: auto;
+                    width: 100%;
+                    overflow: hidden;
+                    border-radius: 40px;
+                    height: calc(100dvh - 140px);
+                    max-height: 800px;
+                    @include breakpoint(lg) {
+                        border-radius: 30px;
+                        max-height: 600px;
+                    }
+
+                    video {
+                        height: 100%;
+                        width: 100%;
+                        overflow: hidden;
+                        object-fit: cover;
+                        border-radius: 40px;
+                        scale: 1.2;
+                        transition: all ease 1s;
+                        height: calc(100dvh - 140px);
+                        max-height: 800px;
+                        @include breakpoint(lg) {
+                            border-radius: 30px;
+                            max-height: 600px;
+                        }
+                    }
+
+                    img {
+                        height: 100%;
+                        width: 100%;
+                        overflow: hidden;
+                        object-fit: cover;
+                        border-radius: 40px;
+                        scale: 1.2;
+                        transition: all ease 1s;
+                        height: calc(100dvh - 140px);
+                        max-height: 800px;
+                        @include breakpoint(lg) {
+                            max-height: 600px;
+                            border-radius: 30px;
+                        }
+                    }
+
+                    &.swiper-slide-active {
+
+                        video,
+                        img {
+                            scale: 1;
+                        }
+                    }
+                }
+            }
+
+
+            .hero-slider-pagination {
+                transform: translateY(-30px);
+                position: relative;
+                z-index: 99;
+                display: flex;
+                justify-content: end;
+                align-items: center;
+                padding-inline: 40px;
+                gap: 4px;
+
+                @include breakpoint(desktop) {
+                    transform: translateY(-10px);
+                    justify-content: center;
+
+                }
+
+                .swiper-pagination-bullet {
+                    height: 4px;
+                    background-color: rgba($white, 0.3);
+                    border-radius: 60px;
+                    width: 20px;
+                    opacity: 1;
+                    margin: 0;
+                    padding: 0;
+                    position: relative;
+                    overflow: hidden;
+
+                    &::before {
+                        content: "";
+                        position: absolute;
+                        inset: 0;
+                        height: 100%;
+                        width: 0;
+                        background-color: $white;
+                        border-radius: 60px;
+
+                    }
+
+                    &.swiper-pagination-bullet-active {
+                        width: 80px;
+
+                        &::before {
+                            width: var(--video-progress);
+                            transition: width linear 0.1s;
+                        }
+                    }
+                }
+            }
+
+
+        }
+    }
+
+}

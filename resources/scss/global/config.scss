@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box !important;
+    margin: 0;
+    padding: 0;
+    color: #242424;
+    -webkit-tap-highlight-color: transparent;
+    /* transparent with keyword */
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    /* transparent with rgba */
+    -webkit-tap-highlight-color: hsla(0, 0, 0, 0);
+    /* transparent with hsla */
+    -webkit-tap-highlight-color: #00000000;
+    /* transparent with hex with alpha */
+    -webkit-tap-highlight-color: #0000;
+    /* transparent with short hex with alpha */
+}
+
+
+ul {
+    li {
+        list-style: none;
+    }
+}
+
+.more-about-section .left {
+    ul {
+        li {
+            list-style: revert;
+        }
+    }
+}
+
+.rich-text-container {
+    ul {
+        li {
+            list-style: revert;
+        }
+    }
+}
+
+a {
+    all: unset;
+    cursor: pointer;
+
+}
+
+button {
+    cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'General Sans', sans-serif;
+}

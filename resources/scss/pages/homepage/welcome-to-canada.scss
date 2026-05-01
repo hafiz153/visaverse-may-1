@@ -1,0 +1,235 @@
+$card-backgrounds: #C0FFF2, #FFCBCB, #CDEDFF, #B8FFB1, #F6F1C2;
+
+
+.welcome-to-canada {
+    .container {
+        border: 1px solid rgba($black, 0.1);
+        padding-block: 80px;
+        border-radius: 40px;
+
+        @include breakpoint(md) {
+            padding-block: 30px;
+        }
+
+        .section-head {
+            margin-inline: auto;
+            padding-inline: 40px;
+
+            @include breakpoint(md) {
+                padding-inline: 16px;
+            }
+        }
+
+        .welcome-cards {
+            margin-top: 170px;
+            padding-inline: 40px;
+
+            @include breakpoint(md) {
+                padding-left: 16px;
+                padding-right: 0;
+            }
+
+            @include breakpoint(lg) {
+                margin-top: 30px;
+            }
+
+            @for $i from 1 through 100 {
+                .welcome-card:nth-child(#{$i}) {
+                    background-color: nth($card-backgrounds, (($i - 1) % length($card-backgrounds)) + 1);
+                }
+            }
+
+            .welcome-card {
+                padding: 30px;
+                border-radius: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                gap: 80px;
+                transition: all 0.3s ease-in-out;
+                height: auto;
+                cursor: pointer;
+
+                @include breakpoint(md) {
+                    gap: 30px;
+                }
+
+                .card-head {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    @include breakpoint(md) {
+                        gap: 10px;
+                    }
+
+                    .card-title {
+                        @extend .desktop-lead-text-3;
+                        color: $black;
+
+                        @include breakpoint(md) {
+                            // mobile-lead-text-3
+                            font-family: $font_general_sans;
+                            font-weight: 500;
+                            font-size: 20px;
+                            line-height: 22px;
+                            letter-spacing: -0.8px;
+                        }
+                    }
+                }
+
+                .card-description {
+                    @extend.desktop-body-text-3;
+                    color: $black;
+                }
+
+                a {
+                    @extend .desktop-lead-text-5;
+                    color: $black;
+                    transition: all ease-in-out 0.5s;
+                    display: inline-block;
+                    position: relative;
+                    max-width: fit-content;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        bottom: -3px;
+                        left: 0;
+                        width: 100%;
+                        height: 1px;
+                        background-color: $blue;
+                        transform: scaleX(0);
+                        transform-origin: left;
+                        transition: transform 0.3s ease-in-out;
+                        z-index: 3;
+                    }
+
+                    &::before {
+                        content: "";
+                        position: absolute;
+                        bottom: -3px;
+                        left: 0;
+                        width: 100%;
+                        height: 1px;
+                        background-color: $black;
+                        z-index: 2;
+                        transform: scaleX(1);
+                        transform-origin: right;
+                        transition: transform 0.3s ease-in-out;
+                    }
+
+                    &:hover::after {
+                        transform: scaleX(0.9);
+                    }
+
+                    &:hover::before {
+                        transform: scaleX(0);
+                    }
+
+                    &:hover {
+                        color: $blue;
+                    }
+                }
+
+
+
+                &:hover {
+                    transform: rotate(0deg);
+                }
+            }
+
+            .navigation-container {
+                position: relative;
+                display: flex;
+                gap: 16px;
+                align-items: center;
+                border-radius: 60px;
+                justify-content: center;
+                margin-top: 30px;
+
+                @include breakpoint(md) {
+                    padding: 7px;
+                }
+
+                .welcome-swiper-next {
+                    height: 40px;
+                    width: 40px;
+                    cursor: pointer;
+                    border: 1px solid $black-200;
+                    border-radius: 50%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    @include breakpoint(md) {
+                        height: 30px;
+                        width: 30px;
+                    }
+
+                    svg {
+                        height: 40px;
+                        width: 40px;
+
+                        @include breakpoint(md) {
+                            height: 20px;
+                            width: 20px;
+                        }
+
+                        path {
+
+                            stroke: $black;
+                            transition: all ease 0.3s;
+                        }
+                    }
+
+                    &:hover {
+                        svg path {
+                            stroke: $blue;
+                        }
+                    }
+                }
+
+
+                .welcome-swiper-prev {
+                    height: 40px;
+                    width: 40px;
+                    cursor: pointer;
+                    border: 1px solid $black-200;
+                    border-radius: 50%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    @include breakpoint(md) {
+                        height: 30px;
+                        width: 30px;
+                    }
+
+                    svg {
+                        height: 40px;
+                        width: 40px;
+
+                        @include breakpoint(md) {
+                            height: 20px;
+                            width: 20px;
+                        }
+
+                        path {
+
+                            stroke: $black;
+                            transition: all ease 0.3s;
+                        }
+                    }
+
+                    &:hover {
+                        svg path {
+                            stroke: $blue;
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+}

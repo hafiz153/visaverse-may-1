@@ -1,0 +1,168 @@
+.settle-in-section {
+    max-width: 1610px;
+    margin: 0 auto;
+    margin-top: 110px;
+    @include breakpoint(md){
+        margin-top: 60px;
+    }
+
+    &.trust-section{
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            @include breakpoint(mlg){
+                grid-template-columns: 1fr;
+            }
+            .section-head {
+                justify-content: start;
+                .btn-primary{
+                    max-width: fit-content;
+                    display: inline-block !important;
+                }
+            }
+            .settle-in-card-container{
+                grid-template-columns: 1fr;
+                margin-top: 0;
+                .settle-in-card{
+                    background-color: #F3F4F6 !important;
+                    border: 1px solid rgba($black, 0.2);
+                }
+            }
+        }
+    }
+    .container {
+
+        .section-head {
+            flex-direction: column;
+            gap: 40px;
+            margin-bottom: 70px;
+            .left,
+            .right {
+                max-width: 730px;
+            }
+        }
+
+        .settle-in-card-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            @include breakpoint(lg){
+                grid-template-columns: 1fr;
+            }
+            .settle-in-card {
+                background-color: #C0FFF2;
+                border-radius: 40px;
+                overflow: hidden;
+                padding: 40px;
+                &.view-more{
+                    background-color: #F9FAFB !important;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    justify-content: center;
+                    align-items: center;
+                    .more-title{
+                        @extend .desktop-lead-text-1-new;
+                    }
+                    .btn-outline{
+                        max-width: fit-content;
+                    }
+                }
+                @include breakpoint(md) {
+                    padding: 20px;
+                    border-radius: 20px;
+                }
+                &:nth-child(1){
+                    background-color: #C0FFF2;
+                }
+                &:nth-child(2){
+                    background-color: #FFCBCB;
+                }
+                &:nth-child(3){
+                    background-color: #B8FFB1;
+                }
+                &:nth-child(4){
+                    background-color: #F6F1C2;
+                }
+                &:nth-child(5){
+                    background-color: #DECBFF;
+                }
+                &:nth-child(6){
+                    background-color: #C0FFF2;
+                }
+                &:nth-child(7){
+                    background-color: #FFCBCB;
+                }
+                &:nth-child(8){
+                    background-color: #B8FFB1;
+                }
+                &:nth-child(9){
+                    background-color: #F6F1C2;
+                }
+                &:nth-child(10){
+                    background-color: #DECBFF;
+                }
+
+                &:nth-child(11){
+                    background-color: #C0FFF2;
+                }
+                &:nth-child(12){
+                    background-color: #FFCBCB;
+                }
+                &:nth-child(13){
+                    background-color: #B8FFB1;
+                }
+                &:nth-child(14){
+                    background-color: #F6F1C2;
+                }
+                &:nth-child(15){
+                    background-color: #DECBFF;
+                }
+                .text-content {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 50px;
+
+                    .journey-title {
+                        @extend .desktop-lead-text-1-new;
+                        color: $black;
+
+                        @include breakpoint(lg) {
+                            font-family: $font_general_sans;
+                            font-weight: 500;
+                            font-size: 30px;
+                            line-height: 34px;
+                            letter-spacing: 0.60px;
+                        }
+                    }
+
+                    ul {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 20px;
+
+                        li {
+                            display: flex;
+                            align-items: center;
+                            gap: 12px;
+                            @extend .desktop-body-text-2;
+
+                          
+
+                            svg {
+                                flex-shrink: 0;
+                            }
+                        }
+                    }
+
+                    a {
+                        max-width: fit-content;
+                    }
+                }
+
+            }
+        }
+    }
+
+}

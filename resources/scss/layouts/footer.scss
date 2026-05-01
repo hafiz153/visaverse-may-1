@@ -1,0 +1,116 @@
+.footer{
+    .container{
+        padding: 50px 40px;
+        border: 1px solid rgba($black, 0.2);
+        border-radius: 40px;
+
+        @include breakpoint (md){
+            padding: 30px 16px;
+        }
+    }
+    .footer-content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @include breakpoint (mlg){
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .footer-col{
+            max-width: 395px;
+            @include breakpoint (mlg){
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+            .footer-description{
+                color: $black;
+                @extend .desktop-footer-link;
+                margin-top: 30px;
+                margin-bottom: 60px;
+            }
+
+            .social-links{
+                display: flex;
+                gap: 10px;
+                a{
+                  @extend .social-icon-link;
+                }
+            }
+        }
+    }
+    .footer-menu-items{
+        display: flex;
+        align-items: start;
+        gap: 136px;
+        @include breakpoint (mlg){
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+            margin-top: 50px;
+        }
+        .footer-col{
+            .footer-col-title{
+                @extend .desktop-lead-text-5;
+                padding-block: 12px;
+                border-bottom: 1px solid rgba($black, 0.2);
+                margin-bottom: 30px;
+                color: $black;
+                text-wrap: nowrap;
+                @include breakpoint (mlg){
+                    border-bottom: 1px solid rgba($black, 0.1);
+                    margin-bottom: 20px;
+
+                }
+            }
+            ul{
+                display: flex;
+                flex-direction: column;
+                gap: 4px;
+                @include breakpoint (mlg){
+                    margin-block: 4px;
+
+                }
+                li{
+                    margin-block: 4px;
+                    @include breakpoint (mlg){
+                        margin-block: 0px;
+    
+                    }
+                }
+            }
+        }
+    }
+
+    .footer-bottom{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 70px;
+        @include breakpoint (mlg){
+            flex-direction: column-reverse;
+            margin-top: 50px;
+            gap: 10px;
+
+        }
+        .copyright-text{
+            @extend .desktop-footer-link;
+            color: $blue;
+
+            @include breakpoint(sm){
+                text-align: center;
+            }
+        }
+
+        .footer-links{
+            display: flex;
+            gap: 16px;
+        }
+    }
+
+   
+}

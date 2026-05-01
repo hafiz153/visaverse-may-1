@@ -1,0 +1,73 @@
+.join-our-network-section {
+    max-width: 1610px;
+    margin: 0 auto;
+    margin-top: 110px;
+
+    @include breakpoint(md) {
+        margin-top: 60px;
+    }
+
+
+    .container {
+
+        .section-head {
+            flex-direction: column;
+            gap: 40px;
+            justify-content: start;
+
+            .left,
+            .right {
+                max-width: 730px;
+            }
+
+            .btn-primary {
+                max-width: fit-content;
+                display: inline-block !important;
+            }
+        }
+
+        .join-card-container {
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;
+
+            @include breakpoint(mlg) {
+                grid-template-columns:1fr 1fr 1fr;
+            }
+            @include breakpoint(lg) {
+                grid-template-columns: 1fr 1fr;
+                margin-top: 30px;
+            }
+
+            @include breakpoint(md) {
+                grid-template-columns: 1fr;
+            }
+
+            .join-card {
+                border-radius: 40px;
+                background-color: #F3F4F6;
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                gap: 90px;
+                height: auto;
+                justify-content: space-between;
+                @include breakpoint(md) {
+                    padding: 20px;
+                    border-radius: 20px;
+                }
+
+                .card-title {
+                    @extend .desktop-lead-text-2;
+                    color: $black;
+                }
+                .card-description {
+                    @extend .desktop-body-text-2;
+                    color: $black;
+                }
+            }
+        }
+    }
+
+}

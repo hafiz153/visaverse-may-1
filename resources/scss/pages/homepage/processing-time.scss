@@ -1,0 +1,54 @@
+.processing-time-section{
+    .container{
+        // border: 1px solid rgba($black, 0.2);
+        border-radius: 40px;
+        padding: 100px;
+        @include breakpoint (lg){
+            padding: 30px 16px;
+        }
+        .processing-time-content{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            max-width: 910px;
+            margin-inline: auto;
+            @include breakpoint (lg){
+                gap: 20px;
+            }
+                .processing-time-title{
+                    @extend .desktop-h1;
+                    color: $black;
+                    text-align: center;
+                    span{
+                        color: $blue;
+                    }
+                    max-width: 600px;
+                    @include breakpoint (lg){
+                        // @extend mobile-h1;
+                        font-weight: 600; 
+                        font-size: 28px;
+                        line-height: 30px;
+                        text-align: center;
+                    }
+                }
+    
+                .processing-time-description{
+                    @extend .desktop-body-text-1;
+                    color: $black;
+                    text-align: center;
+                    @include breakpoint (lg){
+                        // .mobile-body-text-1
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 16px;
+                        text-align: center;
+
+                    }
+                }
+        
+
+        }
+    }
+}

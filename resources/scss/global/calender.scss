@@ -1,0 +1,373 @@
+  .time-slot-modal {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    max-width: 835px;
+    width: 100%;
+    margin: 0 auto;
+
+    // border: 1px #E5E7EB solid;
+    .calender-title {
+      color: $black;
+      @extend .desktop-lead-text-3;
+      padding-bottom: 20px;
+      border-bottom: 1px solid $black-200;
+      margin-bottom: 30px;
+    }
+
+    .calender-description {
+      color: $black-800;
+      @extend .desktop-body-text-2;
+    }
+  }
+
+  .calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+
+    .current-month {
+      color: $black-800;
+      @extend .desktop-body-text-3;
+    }
+
+    .nav-btn {
+      background: none;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+      padding: 5px 10px;
+
+      &.prev-month {
+        background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_2651_35412)'%3E%3Cpath d='M12.5 3.75L6.25 10L12.5 16.25' stroke='%231F2937' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_2651_35412'%3E%3Crect width='20' height='20' fill='white' transform='matrix(4.37114e-08 -1 -1 -4.37114e-08 20 20)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+
+      &.next-month {
+        // background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_2651_35412)'%3E%3Cpath d='M7.5 3.75L13.75 10L7.5 16.25' stroke='%231F2937' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_2651_35412'%3E%3Crect width='20' height='20' fill='white' transform='matrix(-4.37114e-08 1 1 4.37114e-08 0 0)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+
+      &:hover {
+        color: #007bff;
+      }
+    }
+  }
+
+
+
+  .day-name {
+    padding: 5px;
+  }
+
+
+  #calendar-container {
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+    padding-top: 20px;
+
+    @include breakpoint(sm) {
+      border-top: none;
+      margin-top: 0px;
+      padding-top: 0px;
+    }
+  }
+
+  .calender-title {
+    font-family: 'General Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .calender-description {
+    font-family: 'General Sans', sans-serif;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 16px;
+  }
+
+  .current-month {
+    font-weight: 600;
+  }
+
+  .nav-btn {
+    background: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.5 15L7.5 10L12.5 5' stroke='%23374151' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+    border: none;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    opacity: 0.7;
+  }
+
+  .nav-btn.next-month {
+    transform: rotate(180deg);
+  }
+
+  .nav-btn:hover {
+    opacity: 1;
+  }
+
+  .select-time-placeholder {
+    color: #9CA3AF;
+    text-align: center;
+    @extend .desktop-small-text;
+    font-weight: 400;
+    position: absolute; // Added
+    top: 50%; // Added
+    left: 50%; // Optional, if you also want horizontal centering
+    transform: translate(-50%, -50%); // Added for perfect centering
+    width: 100%;
+  }
+
+
+
+  .day-name {
+    @extend .desktop-small-text;
+    padding: 5px;
+  }
+
+  .calendar-day {
+    padding: 10px 6px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    @extend .desktop-small-text;
+  }
+
+  .calendar-day:not(.empty):hover {
+    background-color: #f0f0f0;
+  }
+
+  .calendar-day.selected {
+    background: #4C69FF;
+    border-radius: 10px;
+    color: #FFFFFF;
+
+    &:hover {
+      color: $black;
+    }
+  }
+
+  .calendar-day.disabled {
+    color: #9CA3AF;
+    cursor: not-allowed;
+  }
+
+
+
+  .time-options {
+    display: grid;
+    gap: 6px;
+  }
+
+  .time {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+  }
+
+  .time:hover {
+    background-color: #f0f0f0;
+  }
+
+  .time.selected {
+    background-color: #283AFF;
+    color: white;
+    border-color: #283AFF;
+  }
+
+
+  #selected-time-summary {
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+    padding-top: 20px;
+  }
+
+  .time-summary-title {
+    font-family: 'General Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .time-summary-details {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #f7f7f9;
+    border-radius: 6px;
+  }
+
+  .time-summary-details p {
+    font-family: 'General Sans', sans-serif;
+    margin: 0;
+    font-size: 15px;
+  }
+
+  #edit-time-btn {
+    font-family: 'General Sans', sans-serif;
+    font-size: 14px;
+    color: #283AFF;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    text-decoration: underline;
+  }
+
+  .selector-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+
+    @include breakpoint (lg) {
+      flex-direction: column;
+    }
+  }
+
+  .date-selector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid $black-200;
+    padding: 20px;
+    border-radius: 20px;
+    width: 100%;
+
+    @include breakpoint(lg) {
+      padding: 10px;
+    }
+
+    .time-select-title {
+      padding-bottom: 16px;
+      border-bottom: 1px solid $black-200;
+      margin-bottom: 16px;
+      width: 100%;
+      text-align: center;
+      color: $black-800;
+      @extend .desktop-lead-text-5;
+    }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+      margin-top: 10px;
+      width: 100%;
+
+      .day {
+        padding: 8px;
+        border-radius: 8px;
+        text-align: center;
+        cursor: pointer;
+        @extend .desktop-body-text-3;
+        color: $black;
+        border: 1px solid transparent;
+
+        @include breakpoint(lg) {
+          padding: 4px;
+        }
+
+        &.disabled {
+          color: $black-400;
+          pointer-events: none;
+          cursor: not-allowed;
+          border: none;
+        }
+
+        &.today {
+          border: 1px solid $black-100;
+        }
+
+        &.selected {
+          background: $blue-500;
+          color: $white;
+        }
+
+        &:hover {
+          border: 1px solid $blue-500;
+
+        }
+      }
+    }
+
+    .time-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      width: 100%;
+
+      .time {
+        padding: 14px 12px;
+        border-radius: 8px;
+        background: $black-50;
+        border: 1px solid transparent;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        @extend .desktop-body-text-3;
+        color: $black;
+
+        &.selected {
+          background: $blue-500;
+          color: white;
+        }
+
+        &:hover {
+          border: 1px solid $blue-500;
+        }
+      }
+    }
+  }
+
+  .time-selector-wrapper {
+    max-width: 230px;
+    min-width: 170px;
+    padding: 20px;
+
+    min-height: 200px;
+
+    @include breakpoint(sm){
+      margin-inline: auto;
+    }
+    .time-select-title {
+      padding-bottom: 16px;
+      border-bottom: 1px solid $black-200;
+      margin-bottom: 16px;
+      width: 100%;
+      text-align: center;
+      color: $black-800;
+      @extend .desktop-lead-text-5;
+    }
+    span{
+      font-size: 12px;
+    }
+  }
+
+  .time-selector {
+    position: relative;
+    height: 100%;
+    max-height: 350px;
+    overflow-y: auto;
+    min-height: 200px;
+  }
+
+  .calendar-day-names {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    margin-bottom: 5px;
+    text-align: center;
+    color: $black;
+    width: 100%;
+    @extend .desktop-small-text;
+  }

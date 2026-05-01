@@ -1,0 +1,149 @@
+.who-we-are{
+    .container{
+      @include breakpoint(md){
+        border: 1px solid #F3F4F6;
+        padding: 30px 16px;
+        border-radius: 30px;
+      }
+    }
+}
+
+.who-we-are-section{
+    max-width: 1610px;
+    margin: 0 auto;
+    .container{
+       .who-we-are-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 125px;
+        align-items: center;
+        @include breakpoint(mlg){
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 30px;
+        }
+        .image-content{
+            display: grid;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            @include breakpoint(md){
+                gap: 10px;
+            }
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                border-radius: 30px;
+                @include breakpoint(lg){
+                    border-radius: 15px;
+                }
+            }
+        }
+        .text-content{
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding-block: 40px;
+            @include breakpoint(lg){
+                gap: 20px;
+                padding-block: 0px;
+            }
+            .title{
+                @extend .desktop-h1;
+                color: $black;
+                span{
+                    color: $blue;
+                }
+
+                @include breakpoint(lg){
+                // mobile-h1
+                font-family: $font_general_sans;
+                font-weight: 600; 
+                font-size: 28px;
+                line-height: 30px;
+                letter-spacing: 0.56px;
+                }
+            }
+            .description{
+                @extend .desktop-body-text-1;
+                color: $black;
+                @include breakpoint(lg){
+                      // mobile-body-text-1
+                font-family: $font_inter;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 16px;
+                letter-spacing: 0.32px;
+                }
+            }
+            .key-points-container {
+                display: flex;
+                gap: 20px;
+                justify-content: start;
+                align-items: center;
+                @include breakpoint(lg){
+                    flex-wrap: wrap;
+                }
+                .key-points-card {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    gap: 20px;
+                    max-width: 155px;
+                   @include breakpoint(lg){
+                    flex-direction: row;
+                    align-items: center;
+                    max-width: unset;
+                   }
+                    .icon {
+                        padding: 14.5px;
+                        max-width: fit-content;
+                        border-radius: 20px;
+                        max-height: fit-content;
+                        img {
+                            width: 32px;
+                            height: 32px;
+                            object-fit: contain;
+                        }
+                    }
+
+                    .point-text{
+                        @extend .desktop-lead-text-5;
+                        color: $black;
+                        text-align: start;
+                        @include breakpoint(lg){
+                             // mobile-lead-text-5
+                        font-family: $font_general_sans;
+                        font-weight: 500;
+                        font-size: 16px;
+                        line-height: 20px;
+                        letter-spacing: 0.32px;
+                        }
+                    }
+                }
+            
+                // Apply nth-child to key-points-card and target .icon inside it
+                .key-points-card:nth-child(1) .icon {
+                    background-color: #C0FFF2 !important;
+                }
+                .key-points-card:nth-child(2) .icon {
+                    background-color: #DECBFF !important;
+                }
+                .key-points-card:nth-child(3) .icon {
+                    background-color: #F6F1C2 !important;
+                }
+                .key-points-card:nth-child(4) .icon {
+                    background-color: #B8FFB1 !important;
+                }
+            }
+
+        }
+       }
+    };
+  
+}

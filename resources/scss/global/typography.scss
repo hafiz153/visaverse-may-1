@@ -1,0 +1,260 @@
+// Display text styles
+.desktop-display-1 {
+  font-family: $font_general_sans;
+  font-weight: 600; 
+  font-size: 54px;
+  line-height: 52px;
+  letter-spacing: -0.62px;
+  
+}
+
+.desktop-display-2 {
+  font-family: $font_general_sans;
+  font-weight: 300; 
+  font-style: italic;
+  font-size: 40px;
+  line-height: 40px;
+  letter-spacing: -0.46px;
+  
+}
+
+// Heading styles
+.desktop-h1 {
+  font-family: $font_general_sans;
+  font-weight: 600; // Semibold
+  font-size: 54px;
+  line-height: 52px;
+  letter-spacing: -1.08px;
+}
+
+.desktop-h2 {
+  font-family: $font_general_sans;
+  font-weight: 600; // Semibold
+  font-size: 44px;
+  line-height: 48px;
+  letter-spacing: -0.88px;
+}
+
+// Lead text styles
+.desktop-lead-text-1 {
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 54px;
+  line-height: 32px;
+  
+}
+
+.desktop-lead-text-2 {
+  font-family: $font_general_sans;
+  font-weight: 500; 
+  font-size: 30px;
+  line-height: 24px;
+  letter-spacing: -1.2px;
+}
+
+.desktop-lead-text-3 {
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -0.48px;
+  
+}
+
+.desktop-lead-text-4 {
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.40px;
+}
+
+.desktop-lead-text-5 {
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 18px;
+  letter-spacing: -0.36px;
+}
+
+// Body text styles
+.desktop-body-text-1 {
+  font-family: $font_inter;
+  font-weight: 400; // Regular
+  font-size: 20px;
+  line-height: 20px;
+  letter-spacing: -0.4px;
+}
+
+.desktop-body-text-2 {
+  font-family: $font_inter;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+  letter-spacing: -0.36px;
+}
+
+.desktop-body-text-3 {
+  font-family: $font_inter;
+  font-weight: 400; 
+  font-size: 16px;
+  line-height: 16px;
+  letter-spacing: -0.32px;
+}
+
+// Other text styles
+.desktop-nav-link {
+  font-family: $font_general_sans;
+  font-weight: 500; // Medium
+  font-size: 18px;
+  line-height: 18px;
+  
+}
+
+.desktop-common-link {
+  font-family: $font_general_sans;
+  font-weight: 500; // Medium
+  font-size: 18px;
+  line-height: 26px;
+  
+}
+
+.desktop-button-text {
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 18px;
+  letter-spacing: -0.36px;
+}
+
+.desktop-footer-link {
+  font-family: $font_inter;
+  font-weight: 400; // Regular
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -0.32px;
+}
+
+.desktop-small-text {
+  font-family: $font_inter;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: -0.28px;
+}
+
+// Mobile Typography Styles
+
+// Mobile Display text styles
+.mobile-display-1 {
+  // .mobile-display-1
+  font-family: $font_general_sans;
+  font-weight: 600;
+  font-size: 31px;
+  line-height: 30px;
+  letter-spacing: -0.62px;
+  
+}
+
+.mobile-display-2 {
+  // mobile-display-2
+  font-family: $font_general_sans;
+  font-weight: 300;
+  font-style: italic;
+  font-size: 23px;
+  line-height: 24px;
+  
+}
+
+// Mobile Heading styles
+.mobile-h1 {
+  // mobile-h1
+  font-family: $font_general_sans;
+  font-weight: 600; 
+  font-size: 28px;
+  line-height: 30px;
+  letter-spacing: -0.56px;
+}
+
+// Mobile Lead text styles
+.mobile-lead-text-1 {
+  // mobile-lead-text-1 
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 40px;
+  letter-spacing: -0.8px;
+}
+
+.desktop-lead-text-1-new {
+  // mobile-lead-text-1-new
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 50px;
+  letter-spacing: -0.8px;
+}
+
+.mobile-lead-text-2 {
+  // mobile-lead-text-2
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 24px;
+  letter-spacing: -0.60px;
+  
+}
+
+.mobile-lead-text-3 {
+  // mobile-lead-text-3
+  font-family: $font_general_sans;
+  font-weight: 500; 
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: -0.8px;
+}
+
+.mobile-lead-text-4 {
+  // mobile-lead-text-4
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 18px;
+  letter-spacing: -0.36px;
+}
+
+.mobile-lead-text-5 {
+  // mobile-lead-text-5
+  font-family: $font_general_sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -0.32px;
+}
+
+// Mobile Body text styles
+.mobile-body-text-1 {
+  // mobile-body-text-1
+  font-family: $font_inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  letter-spacing: -0.32px;
+}
+
+// Mobile Other text styles
+.mobile-button-text {
+  font-family: $font_general_sans;
+  font-weight: 500; // Medium
+  font-size: 16px;
+  line-height: 16px;
+  
+}
+
+.mobile-common-link-text {
+  font-family: $font_general_sans;
+  font-weight: 500; 
+  font-size: 10px;
+  line-height: 12px;
+  
+}

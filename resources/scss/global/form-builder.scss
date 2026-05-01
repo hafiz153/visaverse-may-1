@@ -1,0 +1,1232 @@
+.form-builder-section {
+    .step-form {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        @include breakpoint(md) {
+            gap: 20px;
+        }
+    }
+
+    .form-head {
+        padding-bottom: 0;
+    }
+
+    .form-wrapper {
+        border: 1px solid $black-200;
+        padding: 40px;
+        border-radius: 40px;
+    }
+}
+
+.form-text {
+    @extend .desktop-body-text-3;
+    color: $black-800;
+
+}
+
+.form-builder-form-title {
+    color: $black;
+    @extend .desktop-lead-text-2;
+    border-bottom: 1px solid $black-200;
+    padding-bottom: 30px;
+}
+
+.form-builder-form {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1220px;
+    margin-inline: auto;
+    padding-inline: 80px;
+
+    @include breakpoint(lg) {
+        padding-inline: 40px;
+    }
+}
+
+.form-builder-group {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 15px;
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+.form-builder-input {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: end;
+    position: relative;
+
+    .input-label {
+        color: $black;
+        @extend .desktop-lead-text-5;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+
+        label {
+            color: $black;
+            @extend .desktop-lead-text-5;
+        }
+
+
+
+        svg {
+            transform: translateY(1px);
+        }
+    }
+
+    .input-field {
+        width: 100%;
+        padding: 20px;
+        border: 1.5px solid #E5E7EB;
+        border-radius: 20px;
+        outline: none;
+        transition: all 0.3s ease;
+        max-height: 60px;
+        @extend .desktop-lead-text-5;
+        font-weight: 500;
+        color: $black;
+
+        &::placeholder {
+            @extend .desktop-body-text-3;
+            color: #9CA3AF;
+        }
+    }
+
+    // DATE INPUT 
+    .date-icon {
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        right: 20px;
+        bottom: 22px;
+        cursor: pointer;
+    }
+
+}
+
+.form-builder-textarea-input {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: end;
+    position: relative;
+
+    .input-label {
+        color: $black;
+        @extend .desktop-lead-text-5;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        width: 100%;
+
+        label {
+            color: $black;
+            @extend .desktop-lead-text-5;
+            // text-align: center;
+            width: 100%;
+        }
+
+
+
+        svg {
+            transform: translateY(1px);
+        }
+    }
+
+    .input-field {
+        width: 100%;
+        padding: 20px;
+        border: 1.5px solid #E5E7EB;
+        border-radius: 20px;
+        outline: none;
+        transition: all 0.3s ease;
+        max-height: 60px;
+        @extend .desktop-lead-text-5;
+        font-weight: 500;
+        color: $black;
+        min-height: 140px;
+
+        &::placeholder {
+            @extend .desktop-body-text-3;
+            color: #9CA3AF;
+        }
+    }
+}
+
+.add-time-cta {
+    padding: 20px;
+    border: 1.5px dashed $black-200;
+    background-color: $black-50;
+    border-radius: 20px;
+    @extend .desktop-body-text-3;
+    color: $black;
+}
+
+.selected-time-slot {
+    padding: 20px;
+    border: 1.5px dashed $black-200;
+    background-color: $black-50;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+
+    .slot {
+
+        display: flex;
+        gap: 10px;
+        align-items: center;
+
+        span {
+            @extend .desktop-body-text-3;
+            color: $black;
+        }
+    }
+}
+
+.form-builder-radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    .form-builder-radio-input-heads {
+        display: flex;
+        gap: 40px;
+
+        @include breakpoint(md) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .radio-input-head-text {
+            color: $black;
+            @extend .desktop-lead-text-5;
+        }
+    }
+
+    .radio-inputs {
+        display: flex;
+        gap: 20px;
+    }
+
+    .form-builder-radio-input {
+
+        .form-builder-radio-checkbox {
+            display: flex;
+            flex-direction: row-reverse;
+
+            .form-builder-radio-label-text {
+                color: $black;
+                @extend .desktop-lead-text-5;
+            }
+        }
+    }
+
+}
+
+.form-builder-radio-input-heads {
+    display: flex;
+    gap: 40px;
+
+    @include breakpoint(md) {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .radio-input-head-text {
+        color: $black;
+        @extend .desktop-lead-text-5;
+    }
+}
+
+.radio-inputs {
+    display: flex;
+    gap: 20px;
+}
+
+.form-builder-radio-input {
+
+    .form-builder-radio-checkbox {
+        display: flex;
+        flex-direction: row-reverse;
+
+        .form-builder-radio-label-text {
+            color: $black;
+            @extend .desktop-lead-text-5;
+        }
+    }
+}
+
+// FORM CHECKBOX 
+.form-builder-radio-checkbox {
+    display: flex;
+    cursor: pointer;
+    user-select: none;
+    align-items: center;
+    gap: 8px;
+
+    input[type="checkbox"] {
+        display: none;
+    }
+
+    .label-text {
+        color: $black-600;
+        @extend .desktop-body-text-3;
+
+        a {
+            color: $black;
+            text-decoration: underline;
+            transition: all 0.3s ease;
+
+            &:hover {
+                color: $blue;
+            }
+
+        }
+    }
+
+    .checkmark {
+        height: 24px;
+        width: 24px;
+        border: 1.5px solid #E5E7EB;
+        border-radius: 50%;
+        position: relative;
+        transition: all 0.3s ease;
+        flex-shrink: 0;
+    }
+
+    input:checked+.checkmark::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 16px;
+        height: 16px;
+        background-color: $blue;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+
+}
+
+// SELECT INPUT 
+.form-builder-select {
+    width: 100%;
+    padding: 16px 20px; // reduced vertical padding from 20px to 16px
+    border: 1.5px solid #E5E7EB;
+    border-radius: 20px;
+    @extend .desktop-lead-text-5;
+    color: $black;
+    outline: none;
+    transition: 0.3s;
+    appearance: none;
+    line-height: 1.4; // add this line to give vertical breathing room
+    background: url('data:image/svg+xml;utf8,<svg width="22" height="12" viewBox="0 0 22 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.375 1.25L11 10.625L1.625 1.25" stroke="%23242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat;
+    background-position: right 20px center;
+    background-size: 15px;
+    cursor: pointer;
+
+    .select-wrapper {
+        overflow-x: hidden;
+
+        select option:hover {
+            background-color: gray !important;
+        }
+    }
+}
+
+// STEPPER 
+.stepper-container {
+    position: relative;
+    margin: 40px auto;
+    padding-inline: 50px;
+    width: 100%;
+
+    @include breakpoint(md) {
+        padding-inline: 0px;
+    }
+
+    .stepper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+        @include breakpoint(md) {
+            gap: 3px;
+        }
+
+        @include breakpoint(lg) {
+            align-items: start;
+        }
+
+        .step {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+
+            @include breakpoint(lg) {
+                flex-direction: column;
+                justify-content: start;
+            }
+
+
+            .count {
+                width: 50px;
+                height: 50px;
+                background-color: white;
+                border: 1px solid $black-400;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: $black-400;
+                transition: border 0.3s ease, color 0.3s ease;
+                @extend .desktop-lead-text-4;
+                flex-shrink: 0;
+
+                @include breakpoint(md) {
+                    width: 35px;
+                    height: 35px;
+                }
+            }
+
+            .label {
+                @extend .desktop-lead-text-5;
+                display: none;
+                text-align: center;
+
+
+            }
+
+            &.active {
+                .count {
+                    border-color: $blue-500;
+                    color: $blue-500;
+                    border-width: 2px;
+                }
+
+                .label {
+                    display: inline-block;
+
+                    @include breakpoint(md) {
+                        display: none;
+                    }
+                }
+            }
+
+            @include breakpoint(md) {
+                width: 35px;
+                height: 35px;
+                font-size: 16px;
+            }
+
+            &.completed {
+                .count {
+                    background-color: $blue-500;
+                    border-color: $blue-500;
+                    color: transparent;
+                    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'><path fill='white' d='M12.907 22.3555L6.26562 15.7142L7.87496 14.1048L12.6916 18.9328L21.2936 7.82617L23.0956 9.20884L12.907 22.3555Z'/></svg>");
+                    background-repeat: no-repeat;
+                    background-position: center;
+                    background-size: 60%;
+                }
+            }
+        }
+    }
+}
+
+
+// TOOLTIP 
+.tooltip {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 100;
+
+    .tooltip-content {
+        background-color: #374151;
+        padding: 5px 8px;
+        position: absolute;
+        border-radius: 5px;
+        z-index: 10;
+        bottom: 30px;
+        left: -20px;
+        width: max-content;
+        max-width: 380px;
+        max-height: 80px;
+        box-shadow: 0px 4px 8px -2px #1018281A;
+        display: none;
+        pointer-events: none;
+
+        @include breakpoint(sm) {
+            left: -130px;
+            max-width: 280px;
+            max-height: 120px;
+        }
+
+        p {
+            color: white;
+            font-size: 12px;
+            font-family: $font-inter;
+        }
+    }
+
+    .indicator-icon {
+        position: absolute;
+        bottom: 10px;
+        left: -10px;
+        height: 20px;
+        width: 20px;
+        background-color: #374151;
+        z-index: -1;
+        bottom: 30px;
+        transform: rotate(135deg) translateY(-10px);
+        box-shadow: 0px 4px 8px -2px #1018281A;
+        display: none;
+        pointer-events: none;
+
+    }
+
+    &:hover {
+
+        .tooltip-content,
+        .indicator-icon {
+            display: flex;
+        }
+    }
+}
+
+// FORM CTA 
+.form-cta {
+    justify-content: space-between;
+    display: flex;
+    margin-top: 40px;
+
+    #submit {
+        display: none;
+    }
+}
+
+/* Grid column span helpers */
+
+.grid-cols-2 {
+    grid-template-columns: 1fr 1fr;
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-5 {
+    grid-template-columns: repeat(5, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-6 {
+    grid-template-columns: repeat(6, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-7 {
+    grid-template-columns: repeat(7, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-8 {
+    grid-template-columns: repeat(8, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-9 {
+    grid-template-columns: repeat(9, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-10 {
+    grid-template-columns: repeat(10, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.grid-cols-11 {
+    grid-template-columns: repeat(11, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-cols-12 {
+    grid-template-columns: repeat(12, 1fr);
+
+    @include breakpoint(lg) {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    @include breakpoint(md) {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.col-span-1 {
+    grid-column: span 1 / span 1;
+}
+
+.col-span-2 {
+    grid-column: span 2 / span 2;
+}
+
+.col-span-3 {
+    grid-column: span 3 / span 3;
+}
+
+.col-span-4 {
+    grid-column: span 4 / span 4;
+}
+
+.col-span-5 {
+    grid-column: span 5 / span 5;
+}
+
+.col-span-6 {
+    grid-column: span 6 / span 6;
+}
+
+.col-span-7 {
+    grid-column: span 7 / span 7;
+}
+
+.col-span-8 {
+    grid-column: span 8 / span 8;
+}
+
+.col-span-9 {
+    grid-column: span 9 / span 9;
+}
+
+.col-span-10 {
+    grid-column: span 10 / span 10;
+}
+
+.col-span-11 {
+    grid-column: span 11 / span 11;
+}
+
+.col-span-12 {
+    grid-column: span 12 / span 12;
+
+    @include breakpoint(lg) {
+        grid-column: span 6 / span 6;
+    }
+}
+
+/* Add this to your existing CSS file */
+.required-asterisk {
+    color: #d9534f;
+    /* A reddish color, same as the invalid border */
+    font-weight: bold;
+    margin-left: 4px;
+}
+
+
+.server-apply-form-start-screen {
+    max-width: 700px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    .screen-title {
+        @extend .desktop-h2;
+        color: $black;
+    }
+
+    .screen-description {
+        @extend .desktop-body-text-3;
+        color: $black;
+    }
+
+    .screen-lists {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        li {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        span {
+            color: $black;
+            @extend .desktop-lead-text-5;
+            // text-decoration: underline;
+        }
+    }
+
+    .screen-cta {
+        @extend .btn-primary;
+        max-width: fit-content;
+    }
+}
+
+.form-builder-form-subtitle {
+    ul {
+        li {
+            list-style: disc;
+        }
+    }
+}
+
+
+/* --- Styles for Page-Level Back Button & Centered Actions --- */
+.page-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    /* 8px */
+    padding: 0.5rem 1rem;
+    /* 8px 16px */
+    border: 1px solid #E5E7EB;
+    /* gray-200 */
+    border-radius: 9999px;
+    background-color: #FFFFFF;
+    color: #374151;
+    /* gray-700 */
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    margin-bottom: 2rem;
+    /* Spacing from the card below */
+}
+
+.page-back-button:hover {
+    background-color: #F9FAFB;
+    /* gray-50 */
+}
+
+.page-back-button svg {
+    width: 16px;
+    height: 16px;
+}
+
+.screen-actions-centered {
+    display: flex;
+    justify-content: start;
+    margin-top: 1.5rem;
+}
+
+/* --- General & Form Styles (Unchanged) --- */
+.hidden {
+    display: none !important;
+}
+
+.form-builder-group-title {
+    font-family: General Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 18px;
+    letter-spacing: -2%;
+}
+
+.form-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.child-fields-container {
+    padding-top: 1rem;
+    margin-top: 1rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.form-section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.form-section-title:first-of-type {
+    margin-top: 0;
+}
+
+.required-asterisk {
+    color: #ef4444;
+    font-weight: bold;
+    margin-left: 2px;
+}
+
+.is-invalid {
+    border-color: #ef4444 !important;
+    box-shadow: 0 0 0 1px #ef4444;
+}
+
+.form-builder-radio-input-heads.is-invalid {
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.stepper-controls {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    border: 1px solid #d1d5db;
+    background-color: white;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.stepper-controls:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.stepper-controls.hidden {
+    display: none;
+}
+
+#stepper-prev {
+    left: 0;
+}
+
+#stepper-next {
+    right: 0;
+}
+
+.stepper {
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    margin-bottom: -1rem;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.stepper::-webkit-scrollbar {
+    display: none;
+}
+
+.enable-audio.audio-enabled {
+    background-color: #e0e7ff;
+}
+
+.enable-audio.audio-enabled svg path {
+    stroke: #3730a3;
+}
+
+/* --- NEW STYLES for Schedule Meeting Step --- */
+#time-slot-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 1rem;
+}
+
+.time-slot-modal {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.calender-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.calender-description {
+    font-size: 1rem;
+    color: #4b5563;
+    margin: 0;
+    margin-bottom: 1rem;
+}
+
+
+.time-select-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.current-month {
+    font-weight: 600;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.nav-btn::before {
+    content: '';
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-style: solid;
+    border-width: 0 0 2px 2px;
+    transform: rotate(45deg);
+}
+
+// .nav-btn.next-month::before {
+//     transform: rotate(-135deg);
+// }
+
+.nav-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.calendar-day-names,
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    text-align: center;
+}
+
+.day-name {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.calendar .day {
+    padding: 0.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendar .day:not(.disabled):hover {
+    background-color: #eff6ff;
+}
+
+.calendar .day.selected {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.calendar .day.today {
+    font-weight: bold;
+    border: 1px solid #3b82f6;
+}
+
+.calendar .day.disabled {
+    color: #d1d5db;
+    cursor: not-allowed;
+}
+
+.time-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 0.5rem;
+}
+
+.time {
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.time:hover {
+    border-color: #3b82f6;
+}
+
+.time.selected {
+    background-color: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+.time.disabled {
+    background-color: #f3f4f6;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.save-btn {
+    background-color: #3b82f6;
+    color: white;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    align-self: flex-end;
+    transition: background-color 0.2s;
+}
+
+.save-btn:hover {
+    background-color: #2563eb;
+}
+
+.save-btn:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.add-time-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border: 1px dashed #9ca3af;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #374151;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 1rem;
+}
+
+.add-time-cta:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+}
+
+.add-time-cta:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+#time-slots-input-hidden.is-invalid+#selected-time-slots-container+.add-time-cta {
+    border-color: #ef4444 !important;
+    color: #ef4444;
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+#selected-time-slots-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.selected-time-slot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.selected-time-slot .slot-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.selected-time-slot .slot-info .slot {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+}
+
+.selected-time-slot .remove-slot-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ef4444;
+}
+
+.selected-time-slot .remove-slot-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* --- NEW STYLES for Dynamic Fields --- */
+.dynamic-item-wrapper {
+    position: relative;
+    padding: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    background-color: #f9fafb;
+}
+
+.remove-dynamic-item-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: none;
+    border: none;
+    color: #ef4444;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    line-height: 1;
+}
+
+.remove-dynamic-item-btn:hover {
+    background-color: #fee2e2;
+}
+
+.add-dynamic-item-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #f9fafb;
+    color: #374151;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 0.5rem;
+}
+
+.add-dynamic-item-btn:hover {
+    background-color: #f3f4f6;
+}
+.form-wrapper{
+    span{
+        color: $black-400;
+    }
+}

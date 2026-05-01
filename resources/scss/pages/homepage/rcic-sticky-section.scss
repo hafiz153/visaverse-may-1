@@ -1,0 +1,166 @@
+.rcic-sticky-cards {
+  .sticky-card-container {
+    height: fit-content;
+  }
+
+  .sticky-card {
+    // top: 0px;
+    // position: sticky;
+    background-color: white;
+    padding-block: 100px;
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+
+    @include breakpoint(desktop-start) {
+      flex-direction: column;
+      padding-top: 30px;
+      padding-bottom: 0;
+    }
+
+    &:nth-child(even) {
+      flex-direction: row-reverse;
+
+      @include breakpoint(desktop-start) {
+        flex-direction: column;
+
+      }
+
+      .rcic-left {
+        padding-left: 80px;
+
+        @include breakpoint(desktop-start) {
+          padding-left: 0px;
+        }
+
+        padding-right: 0px;
+      }
+    }
+
+    .rcic-left {
+      width: 100%;
+      padding-right: 80px;
+      user-select: none;
+
+      @include breakpoint(md) {
+        padding-right: 0
+      }
+
+      .rcic-title {
+        @extend .desktop-h1;
+        color: $black;
+        margin-bottom: 60px;
+        user-select: none;
+        max-width: 650px;
+
+        span {
+          color: $blue;
+        }
+
+        @include breakpoint (md) {
+          text-align: center;
+          margin-bottom: 30px;
+          // mobile-h1
+          font-family: $font_general_sans;
+          font-weight: 600;
+          font-size: 28px;
+          line-height: 30px;
+          letter-spacing: 0.56px;
+        }
+      }
+
+      .rcic-description {
+        @extend .desktop-body-text-1;
+        color: $black;
+        margin-bottom: 30px;
+
+        strong {
+          font-weight: 600;
+        }
+
+        @include breakpoint(md) {
+          // mobile-body-text-1
+          font-family: $font_inter;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 16px;
+          letter-spacing: 0.32px;
+        }
+      }
+
+      .rcic-features {
+        display: flex;
+        flex-direction: column;
+
+        li {
+          height: 40px;
+          display: flex;
+          align-items: center;
+          @extend .desktop-lead-text-5;
+
+          @include breakpoint(md) {
+            // mobile-lead-text-5
+            font-family: $font_general_sans;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 20px;
+            letter-spacing: 0.32px;
+          }
+
+          .icon {
+            height: 40px;
+            width: 40px;
+          }
+        }
+
+      }
+
+      .cta-container {
+        display: flex;
+
+        @include breakpoint(md) {
+          justify-content: center;
+        }
+
+        .btn-primary {
+          margin-top: 30px;
+        }
+      }
+
+    }
+
+    .rcic-right {
+      width: 100%;
+      overflow: hidden;
+      transform: translateX(-2px);
+      user-select: none;
+
+      @include breakpoint (desktop-start) {
+        height: 100%;
+        max-height: 600px;
+        transform: translateX(0px);
+        margin-top: 30px;
+        border-radius: 30px;
+      }
+
+      img {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 30px;
+
+        @include breakpoint (desktop-start) {
+          height: 100%;
+          max-height: 600px;
+        }
+
+        @include breakpoint(md) {
+          height: 300px;
+        }
+
+      }
+    }
+  }
+}

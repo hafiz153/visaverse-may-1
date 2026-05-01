@@ -1,0 +1,53 @@
+.why-choose-rcic {
+    max-width: 1610px;
+    margin: 0 auto;
+    .container{
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        justify-content: center;
+        align-items: center;
+        @include breakpoint(md){
+            gap: 50px;
+        }
+        .section-title{
+            
+                @extend .desktop-h1;
+                color: $black;
+    
+                @include breakpoint (md) {
+                    // @extend mobile-h1;
+                    font-weight: 600;
+                    font-size: 28px;
+                    line-height: 30px;
+                    text-align: center;
+                }
+            
+        }
+        .why-choose-rcic-cards{
+            display: flex;
+            gap: 140px;
+            flex-wrap: wrap;
+            justify-content: center;
+            @include breakpoint(md){
+                gap: 50px;
+            }
+            .why-choose-card{
+                display: flex;
+                flex-direction: column;
+                gap: 34px;
+                align-items: center;
+                justify-content: center;
+                img{
+                    height: 50px;
+                    width: 50px;
+                    object-fit: contain;
+                }
+                .card-title{
+                    @extend .desktop-lead-text-3;
+                    color: $black;
+                }
+            }
+        }
+    }
+}

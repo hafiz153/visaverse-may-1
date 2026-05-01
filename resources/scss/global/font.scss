@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* General Sans Font Family */
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Extralight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-ExtralightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Italic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-SemiboldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../fonts/GeneralSans-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Font Variables */
+$font_general_sans: "General Sans", sans-serif;
+$font_inter: "Inter", sans-serif;
+
+/* Font Utility Classes */
+.font-general-sans {
+    font-family: "General Sans", sans-serif;
+}
+
+.font-general-sans-light {
+    font-family: "General Sans", sans-serif;
+    font-weight: 200;
+}
+
+.font-general-sans-regular {
+    font-family: "General Sans", sans-serif;
+    font-weight: 400;
+}
+
+.font-general-sans-medium {
+    font-family: "General Sans", sans-serif;
+    font-weight: 500;
+}
+
+.font-general-sans-semibold {
+    font-family: "General Sans", sans-serif;
+    font-weight: 600;
+}
+
+.font-general-sans-bold {
+    font-family: "General Sans", sans-serif;
+    font-weight: 700;
+}
+
+.font-general-sans-italic {
+    font-family: "General Sans", sans-serif;
+    font-style: italic;
+}
+
+.font-inter {
+    font-family: "Inter", sans-serif;
+}
+
+.font-inter-light {
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+}
+
+.font-inter-regular {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+}
+
+.font-inter-medium {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+}
+
+.font-inter-bold {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+}
+

@@ -1,0 +1,46 @@
+/* Video popup styles */
+.video-popup {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+
+  }
+
+  .video-popup-content {
+    position: relative;
+    margin: 0 auto;
+    width: 80%;
+    max-width: 700px;
+  }
+
+  .video-popup-content video {
+    width: 100%;
+    height: auto;
+  }
+
+  .video-popup-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    background-color: rgba($blue, 0.2); /* Fixed */
+    font-size: 34px;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10001; /* Ensure it's above video */
+  }
